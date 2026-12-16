@@ -1,0 +1,1814 @@
+[
+  {
+    "url": "https://en.wikipedia.org/wiki/Web_scraping",
+    "final_url": "https://en.wikipedia.org/wiki/Web_scraping",
+    "status_code": 200,
+    "title": "Web scraping - Wikipedia",
+    "headings": {
+      "h1": [
+        "Web scraping"
+      ],
+      "h2": [
+        "Contents",
+        "History",
+        "Techniques",
+        "Legal issues",
+        "Methods to prevent web scraping",
+        "See also",
+        "References"
+      ],
+      "h3": [
+        "Human copy-and-paste",
+        "Text pattern matching",
+        "HTTP programming",
+        "HTML parsing",
+        "DOM parsing",
+        "Vertical aggregation",
+        "Semantic annotation recognizing",
+        "Computer vision web-page analysis",
+        "United States",
+        "European Union",
+        "Australia",
+        "India"
+      ]
+    },
+    "links": [
+      {
+        "text": "Main page",
+        "href": "https://en.wikipedia.org/wiki/Main_Page"
+      },
+      {
+        "text": "Contents",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:Contents"
+      },
+      {
+        "text": "Current events",
+        "href": "https://en.wikipedia.org/wiki/Portal:Current_events"
+      },
+      {
+        "text": "Random article",
+        "href": "https://en.wikipedia.org/wiki/Special:Random"
+      },
+      {
+        "text": "About Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:About"
+      },
+      {
+        "text": "Contact us",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:Contact_us"
+      },
+      {
+        "text": "Help",
+        "href": "https://en.wikipedia.org/wiki/Help:Contents"
+      },
+      {
+        "text": "Learn to edit",
+        "href": "https://en.wikipedia.org/wiki/Help:Introduction"
+      },
+      {
+        "text": "Community portal",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:Community_portal"
+      },
+      {
+        "text": "Recent changes",
+        "href": "https://en.wikipedia.org/wiki/Special:RecentChanges"
+      },
+      {
+        "text": "Upload file",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:File_upload_wizard"
+      },
+      {
+        "text": "Special pages",
+        "href": "https://en.wikipedia.org/wiki/Special:SpecialPages"
+      },
+      {
+        "text": "Search",
+        "href": "https://en.wikipedia.org/wiki/Special:Search"
+      },
+      {
+        "text": "Donate",
+        "href": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en"
+      },
+      {
+        "text": "Create account",
+        "href": "https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Web+scraping"
+      },
+      {
+        "text": "Log in",
+        "href": "https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Web+scraping"
+      },
+      {
+        "text": "العربية",
+        "href": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AC%D8%B1%D9%8A%D9%81_%D9%88%D9%8A%D8%A8"
+      },
+      {
+        "text": "الدارجة",
+        "href": "https://ary.wikipedia.org/wiki/%D8%AA%D8%BA%D8%B1%D8%A7%D9%81_%D9%84%D9%88%D9%8A%D8%A8"
+      },
+      {
+        "text": "Català",
+        "href": "https://ca.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "Čeština",
+        "href": "https://cs.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "Deutsch",
+        "href": "https://de.wikipedia.org/wiki/Screen_Scraping"
+      },
+      {
+        "text": "Español",
+        "href": "https://es.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "Euskara",
+        "href": "https://eu.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "فارسی",
+        "href": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D8%B4%DB%8C%D8%AF%D9%86_%D9%88%D8%A8"
+      },
+      {
+        "text": "Français",
+        "href": "https://fr.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "Bahasa Indonesia",
+        "href": "https://id.wikipedia.org/wiki/Penggalian_web"
+      },
+      {
+        "text": "Íslenska",
+        "href": "https://is.wikipedia.org/wiki/Vefs%C3%B6fnun"
+      },
+      {
+        "text": "Italiano",
+        "href": "https://it.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "日本語",
+        "href": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B9%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%94%E3%83%B3%E3%82%B0"
+      },
+      {
+        "text": "한국어",
+        "href": "https://ko.wikipedia.org/wiki/%EC%9B%B9_%EC%8A%A4%ED%81%AC%EB%9E%98%ED%95%91"
+      },
+      {
+        "text": "Latviešu",
+        "href": "https://lv.wikipedia.org/wiki/Rasmo%C5%A1ana"
+      },
+      {
+        "text": "Nederlands",
+        "href": "https://nl.wikipedia.org/wiki/Scrapen"
+      },
+      {
+        "text": "Português",
+        "href": "https://pt.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "Русский",
+        "href": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%B1-%D1%81%D0%BA%D1%80%D0%B5%D0%B9%D0%BF%D0%B8%D0%BD%D0%B3"
+      },
+      {
+        "text": "Türkçe",
+        "href": "https://tr.wikipedia.org/wiki/Web_kaz%C4%B1ma"
+      },
+      {
+        "text": "Українська",
+        "href": "https://uk.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "粵語",
+        "href": "https://zh-yue.wikipedia.org/wiki/%E7%B6%B2%E9%A0%81%E5%88%AE%E6%96%99"
+      },
+      {
+        "text": "中文",
+        "href": "https://zh.wikipedia.org/wiki/%E7%BD%91%E9%A1%B5%E6%8A%93%E5%8F%96"
+      },
+      {
+        "text": "Edit links",
+        "href": "https://www.wikidata.org/wiki/Special:EntityPage/Q665452#sitelinks-wikipedia"
+      },
+      {
+        "text": "Article",
+        "href": "https://en.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+        "text": "Talk",
+        "href": "https://en.wikipedia.org/wiki/Talk:Web_scraping"
+      },
+      {
+        "text": "Edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit"
+      },
+      {
+        "text": "View history",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=history"
+      },
+      {
+        "text": "What links here",
+        "href": "https://en.wikipedia.org/wiki/Special:WhatLinksHere/Web_scraping"
+      },
+      {
+        "text": "Related changes",
+        "href": "https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Web_scraping"
+      },
+      {
+        "text": "Upload file",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard"
+      },
+      {
+        "text": "Permanent link",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&oldid=1391276702"
+      },
+      {
+        "text": "Page information",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=info"
+      },
+      {
+        "text": "Cite this page",
+        "href": "https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Web_scraping&id=1391276702&wpFormIdentifier=titleform"
+      },
+      {
+        "text": "Get shortened URL",
+        "href": "https://en.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FWeb_scraping"
+      },
+      {
+        "text": "Switch to legacy parser",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&useparsoid=0"
+      },
+      {
+        "text": "Download as PDF",
+        "href": "https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Web_scraping&action=show-download-screen"
+      },
+      {
+        "text": "Wikimedia Commons",
+        "href": "https://commons.wikimedia.org/wiki/Category:Web_scraping"
+      },
+      {
+        "text": "Wikidata item",
+        "href": "https://www.wikidata.org/wiki/Special:EntityPage/Q665452"
+      },
+      {
+        "text": "Data scraping",
+        "href": "https://en.wikipedia.org/wiki/Data_scraping"
+      },
+      {
+        "text": "Scraper site",
+        "href": "https://en.wikipedia.org/wiki/Scraper_site"
+      },
+      {
+        "text": "improve it",
+        "href": "https://en.wikipedia.org/wiki/Special:EditPage/Web_scraping"
+      },
+      {
+        "text": "Learn how and when to remove these messages",
+        "href": "https://en.wikipedia.org/wiki/Help:Maintenance_template_removal"
+      },
+      {
+        "text": "",
+        "href": "https://en.wikipedia.org/wiki/File:Question_book-new.svg"
+      },
+      {
+        "text": "more citations",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:Verifiability"
+      },
+      {
+        "text": "adding citations to reliable sources",
+        "href": "https://en.wikipedia.org/wiki/Help:Referencing_for_beginners"
+      },
+      {
+        "text": "removed",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:Verifiability#Burden_of_evidence"
+      },
+      {
+        "text": "\"Web scraping\"",
+        "href": "https://www.google.com/search?as_eq=wikipedia&q=%22Web+scraping%22"
+      },
+      {
+        "text": "news",
+        "href": "https://www.google.com/search?tbm=nws&q=%22Web+scraping%22+-wikipedia&tbs=ar:1"
+      },
+      {
+        "text": "newspapers",
+        "href": "https://www.google.com/search?&q=%22Web+scraping%22&tbs=bkt:s&tbm=bks"
+      },
+      {
+        "text": "books",
+        "href": "https://www.google.com/search?tbs=bks:1&q=%22Web+scraping%22+-wikipedia"
+      },
+      {
+        "text": "scholar",
+        "href": "https://scholar.google.com/scholar?q=%22Web+scraping%22"
+      },
+      {
+        "text": "JSTOR",
+        "href": "https://www.jstor.org/action/doBasicSearch?Query=%22Web+scraping%22&acc=on&wc=on"
+      },
+      {
+        "text": "extracting data",
+        "href": "https://en.wikipedia.org/wiki/Data_extraction"
+      },
+      {
+        "text": "websites",
+        "href": "https://en.wikipedia.org/wiki/Website"
+      },
+      {
+        "text": "World Wide Web",
+        "href": "https://en.wikipedia.org/wiki/World_Wide_Web"
+      },
+      {
+        "text": "Hypertext Transfer Protocol",
+        "href": "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol"
+      },
+      {
+        "text": "web browser",
+        "href": "https://en.wikipedia.org/wiki/Web_browser"
+      },
+      {
+        "text": "bot",
+        "href": "https://en.wikipedia.org/wiki/Internet_bot"
+      },
+      {
+        "text": "web crawler",
+        "href": "https://en.wikipedia.org/wiki/Web_crawler"
+      },
+      {
+        "text": "database",
+        "href": "https://en.wikipedia.org/wiki/Database"
+      },
+      {
+        "text": "spreadsheet",
+        "href": "https://en.wikipedia.org/wiki/Spreadsheet"
+      },
+      {
+        "text": "retrieval",
+        "href": "https://en.wikipedia.org/wiki/Data_retrieval"
+      },
+      {
+        "text": "analysis",
+        "href": "https://en.wikipedia.org/wiki/Data_analysis"
+      },
+      {
+        "text": "parsed",
+        "href": "https://en.wikipedia.org/wiki/Parsing"
+      },
+      {
+        "text": "URLs",
+        "href": "https://en.wikipedia.org/wiki/URL"
+      },
+      {
+        "text": "contact scraping",
+        "href": "https://en.wikipedia.org/wiki/Contact_scraping"
+      },
+      {
+        "text": "e-commerce",
+        "href": "https://en.wikipedia.org/wiki/E-commerce"
+      },
+      {
+        "text": "data science",
+        "href": "https://en.wikipedia.org/wiki/Data_science"
+      },
+      {
+        "text": "trend analysis",
+        "href": "https://en.wikipedia.org/wiki/Trend_analysis"
+      },
+      {
+        "text": "predictive modelling",
+        "href": "https://en.wikipedia.org/wiki/Predictive_modelling"
+      },
+      {
+        "text": "benchmarking",
+        "href": "https://en.wikipedia.org/wiki/Benchmarking"
+      },
+      {
+        "text": "web indexing",
+        "href": "https://en.wikipedia.org/wiki/Web_indexing"
+      },
+      {
+        "text": "web mining",
+        "href": "https://en.wikipedia.org/wiki/Web_mining"
+      },
+      {
+        "text": "data mining",
+        "href": "https://en.wikipedia.org/wiki/Data_mining"
+      },
+      {
+        "text": "price comparison",
+        "href": "https://en.wikipedia.org/wiki/Comparison_shopping_website"
+      },
+      {
+        "text": "product review",
+        "href": "https://en.wikipedia.org/wiki/Product_review"
+      },
+      {
+        "text": "real estate listings",
+        "href": "https://en.wikipedia.org/wiki/Real_estate_listings"
+      },
+      {
+        "text": "website change detection",
+        "href": "https://en.wikipedia.org/wiki/Change_detection_and_notification"
+      },
+      {
+        "text": "web mashup",
+        "href": "https://en.wikipedia.org/wiki/Web_mashup"
+      },
+      {
+        "text": "web data integration",
+        "href": "https://en.wikipedia.org/wiki/Web_data_integration"
+      },
+      {
+        "text": "Web pages",
+        "href": "https://en.wikipedia.org/wiki/Web_page"
+      },
+      {
+        "text": "markup languages",
+        "href": "https://en.wikipedia.org/wiki/Markup_languages"
+      },
+      {
+        "text": "HTML",
+        "href": "https://en.wikipedia.org/wiki/HTML"
+      },
+      {
+        "text": "XHTML",
+        "href": "https://en.wikipedia.org/wiki/XHTML"
+      },
+      {
+        "text": "end-users",
+        "href": "https://en.wikipedia.org/wiki/End-user_(computer_science)"
+      },
+      {
+        "text": "market research",
+        "href": "https://en.wikipedia.org/wiki/Market_research"
+      },
+      {
+        "text": "price comparison",
+        "href": "https://en.wikipedia.org/wiki/Price_comparison"
+      },
+      {
+        "text": "artificial intelligence",
+        "href": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+      },
+      {
+        "text": "DOM",
+        "href": "https://en.wikipedia.org/wiki/Document_Object_Model"
+      },
+      {
+        "text": "computer vision",
+        "href": "https://en.wikipedia.org/wiki/Computer_vision"
+      },
+      {
+        "text": "natural language processing",
+        "href": "https://en.wikipedia.org/wiki/Natural_language_processing"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=1"
+      },
+      {
+        "text": "birth of the World Wide Web",
+        "href": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web"
+      },
+      {
+        "text": "web robot",
+        "href": "https://en.wikipedia.org/wiki/Web_robot"
+      },
+      {
+        "text": "World Wide Web Wanderer",
+        "href": "https://en.wikipedia.org/wiki/World_Wide_Web_Wanderer"
+      },
+      {
+        "text": "search engine",
+        "href": "https://en.wikipedia.org/wiki/Search_engine"
+      },
+      {
+        "text": "JumpStation",
+        "href": "https://en.wikipedia.org/wiki/JumpStation"
+      },
+      {
+        "text": "API",
+        "href": "https://en.wikipedia.org/wiki/API"
+      },
+      {
+        "text": "Salesforce",
+        "href": "https://en.wikipedia.org/wiki/Salesforce.com"
+      },
+      {
+        "text": "eBay",
+        "href": "https://en.wikipedia.org/wiki/EBay"
+      },
+      {
+        "text": "LLM",
+        "href": "https://en.wikipedia.org/wiki/Large_language_model"
+      },
+      {
+        "text": "web traffic",
+        "href": "https://en.wikipedia.org/wiki/Web_traffic"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=2"
+      },
+      {
+        "text": "instructions or advice",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:What_Wikipedia_is_not#GUIDE"
+      },
+      {
+        "text": "Wikiversity",
+        "href": "https://en.wikiversity.org/wiki/"
+      },
+      {
+        "text": "Wikibooks",
+        "href": "https://en.wikibooks.org/wiki/"
+      },
+      {
+        "text": "Wikivoyage",
+        "href": "https://en.wikivoyage.org/wiki/"
+      },
+      {
+        "text": "machine-readable format",
+        "href": "https://en.wikipedia.org/wiki/Machine-readable_medium_and_data"
+      },
+      {
+        "text": "text processing",
+        "href": "https://en.wikipedia.org/wiki/Text_processing"
+      },
+      {
+        "text": "Semantic Web",
+        "href": "https://en.wikipedia.org/wiki/Semantic_Web"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=3"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=4"
+      },
+      {
+        "text": "grep",
+        "href": "https://en.wikipedia.org/wiki/Grep"
+      },
+      {
+        "text": "regular expression",
+        "href": "https://en.wikipedia.org/wiki/Regular_expression"
+      },
+      {
+        "text": "Perl",
+        "href": "https://en.wikipedia.org/wiki/Perl"
+      },
+      {
+        "text": "Python",
+        "href": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=5"
+      },
+      {
+        "text": "Static",
+        "href": "https://en.wikipedia.org/wiki/Static_web_page"
+      },
+      {
+        "text": "dynamic web pages",
+        "href": "https://en.wikipedia.org/wiki/Dynamic_web_page"
+      },
+      {
+        "text": "socket programming",
+        "href": "https://en.wikipedia.org/wiki/Socket_programming"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=6"
+      },
+      {
+        "text": "wrapper",
+        "href": "https://en.wikipedia.org/wiki/Wrapper_(data_mining)"
+      },
+      {
+        "text": "semi-structured data",
+        "href": "https://en.wikipedia.org/wiki/Semi-structured_data"
+      },
+      {
+        "text": "XQuery",
+        "href": "https://en.wikipedia.org/wiki/XQuery"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=7"
+      },
+      {
+        "text": "Selenium",
+        "href": "https://en.wikipedia.org/wiki/Selenium_(software)"
+      },
+      {
+        "text": "Playwright",
+        "href": "https://en.wikipedia.org/wiki/Playwright_(software)"
+      },
+      {
+        "text": "Chrome",
+        "href": "https://en.wikipedia.org/wiki/ChromeOS"
+      },
+      {
+        "text": "Firefox",
+        "href": "https://en.wikipedia.org/wiki/Firefox"
+      },
+      {
+        "text": "XPath",
+        "href": "https://en.wikipedia.org/wiki/XPath"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=8"
+      },
+      {
+        "text": "Long Tail",
+        "href": "https://en.wikipedia.org/wiki/Long_Tail"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=9"
+      },
+      {
+        "text": "metadata",
+        "href": "https://en.wikipedia.org/wiki/Metadata"
+      },
+      {
+        "text": "Microformat",
+        "href": "https://en.wikipedia.org/wiki/Microformat"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=10"
+      },
+      {
+        "text": "machine learning",
+        "href": "https://en.wikipedia.org/wiki/Machine_learning"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=11"
+      },
+      {
+        "text": "worldwide view",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Countering_systemic_bias"
+      },
+      {
+        "text": "terms of service",
+        "href": "https://en.wikipedia.org/wiki/Terms_of_service"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=12"
+      },
+      {
+        "text": "legal claims",
+        "href": "https://en.wikipedia.org/wiki/Cause_of_action"
+      },
+      {
+        "text": "Computer Fraud and Abuse Act",
+        "href": "https://en.wikipedia.org/wiki/Computer_Fraud_and_Abuse_Act"
+      },
+      {
+        "text": "trespass to chattel",
+        "href": "https://en.wikipedia.org/wiki/Trespass_to_chattels"
+      },
+      {
+        "text": "Feist Publications v. Rural Telephone Service",
+        "href": "https://en.wikipedia.org/wiki/Feist_Publications,_Inc.,_v._Rural_Telephone_Service_Co."
+      },
+      {
+        "text": "eBay v. Bidder's Edge",
+        "href": "https://en.wikipedia.org/wiki/EBay_v._Bidder's_Edge"
+      },
+      {
+        "text": "auction sniping",
+        "href": "https://en.wikipedia.org/wiki/Auction_sniping"
+      },
+      {
+        "text": "chattels",
+        "href": "https://en.wikipedia.org/wiki/Personal_property"
+      },
+      {
+        "text": "plaintiff",
+        "href": "https://en.wikipedia.org/wiki/Plaintiff"
+      },
+      {
+        "text": "defendant",
+        "href": "https://en.wikipedia.org/wiki/Defendant"
+      },
+      {
+        "text": "screen scraping",
+        "href": "https://en.wikipedia.org/wiki/Screen_scraping"
+      },
+      {
+        "text": "American Airlines",
+        "href": "https://en.wikipedia.org/wiki/American_Airlines"
+      },
+      {
+        "text": "injunction",
+        "href": "https://en.wikipedia.org/wiki/Injunction"
+      },
+      {
+        "text": "Southwest Airlines",
+        "href": "https://en.wikipedia.org/wiki/Southwest_Airlines"
+      },
+      {
+        "text": "US Copyright law",
+        "href": "https://en.wikipedia.org/wiki/US_Copyright_law"
+      },
+      {
+        "text": "Supreme Court of the United States",
+        "href": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States"
+      },
+      {
+        "text": "Yahoo!",
+        "href": "https://en.wikipedia.org/wiki/Yahoo!"
+      },
+      {
+        "text": "Craigslist v. 3Taps",
+        "href": "https://en.wikipedia.org/wiki/Craigslist_v._3Taps"
+      },
+      {
+        "text": "Cvent Inc.",
+        "href": "https://en.wikipedia.org/wiki/Cvent"
+      },
+      {
+        "text": "Eventbrite Inc.",
+        "href": "https://en.wikipedia.org/wiki/Eventbrite"
+      },
+      {
+        "text": "district court for the eastern district of Virginia",
+        "href": "https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Eastern_District_of_Virginia"
+      },
+      {
+        "text": "browsewrap",
+        "href": "https://en.wikipedia.org/wiki/Browsewrap"
+      },
+      {
+        "text": "United States District Court for the Eastern District of Pennsylvania",
+        "href": "https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Eastern_District_of_Pennsylvania"
+      },
+      {
+        "text": "QVC",
+        "href": "https://en.wikipedia.org/wiki/QVC"
+      },
+      {
+        "text": "Facebook, Inc. v. Power Ventures, Inc.",
+        "href": "https://en.wikipedia.org/wiki/Facebook,_Inc._v._Power_Ventures,_Inc."
+      },
+      {
+        "text": "Electronic Frontier Foundation",
+        "href": "https://en.wikipedia.org/wiki/Electronic_Frontier_Foundation"
+      },
+      {
+        "text": "Associated Press v. Meltwater U.S. Holdings, Inc.",
+        "href": "https://en.wikipedia.org/wiki/Associated_Press_v._Meltwater_U.S._Holdings,_Inc."
+      },
+      {
+        "text": "Ninth Circuit",
+        "href": "https://en.wikipedia.org/wiki/Ninth_Circuit"
+      },
+      {
+        "text": "hiQ Labs v. LinkedIn",
+        "href": "https://en.wikipedia.org/wiki/HiQ_Labs_v._LinkedIn"
+      },
+      {
+        "text": "United States Supreme Court",
+        "href": "https://en.wikipedia.org/wiki/United_States_Supreme_Court"
+      },
+      {
+        "text": "Van Buren v. United States",
+        "href": "https://en.wikipedia.org/wiki/Van_Buren_v._United_States"
+      },
+      {
+        "text": "Internet Archive",
+        "href": "https://en.wikipedia.org/wiki/Internet_Archive"
+      },
+      {
+        "text": "citation needed",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:Citation_needed"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=13"
+      },
+      {
+        "text": "Danish Maritime and Commercial Court",
+        "href": "https://en.wikipedia.org/wiki/Maritime_and_Commercial_Court_(Denmark)"
+      },
+      {
+        "text": "inchoate",
+        "href": "https://en.wikipedia.org/wiki/Inchoate_offense"
+      },
+      {
+        "text": "Ryanair",
+        "href": "https://en.wikipedia.org/wiki/Ryanair"
+      },
+      {
+        "text": "click-wrap",
+        "href": "https://en.wikipedia.org/wiki/Clickwrap"
+      },
+      {
+        "text": "Michael Hanna",
+        "href": "https://en.wikipedia.org/wiki/Michael_Hanna_(judge)"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=14"
+      },
+      {
+        "text": "Spam Act 2003",
+        "href": "https://en.wikipedia.org/wiki/Spam_Act_2003"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=15"
+      },
+      {
+        "text": "Information Technology Act, 2000",
+        "href": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000#:~:text=From_Wikipedia,_the_free_encyclopedia_The_Information_Technology,in_India_dealing_with_cybercrime_and_electronic_commerce."
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=16"
+      },
+      {
+        "text": "IP address",
+        "href": "https://en.wikipedia.org/wiki/IP_address"
+      },
+      {
+        "text": "geolocation",
+        "href": "https://en.wikipedia.org/wiki/Geolocation"
+      },
+      {
+        "text": "DNSRBL",
+        "href": "https://en.wikipedia.org/wiki/DNSBL"
+      },
+      {
+        "text": "web service",
+        "href": "https://en.wikipedia.org/wiki/Web_service"
+      },
+      {
+        "text": "API",
+        "href": "https://en.wikipedia.org/wiki/Application_programming_interface"
+      },
+      {
+        "text": "user agent",
+        "href": "https://en.wikipedia.org/wiki/User_agent"
+      },
+      {
+        "text": "strings",
+        "href": "https://en.wikipedia.org/wiki/String_(computer_science)"
+      },
+      {
+        "text": "robots.txt",
+        "href": "https://en.wikipedia.org/wiki/Robots_exclusion_standard"
+      },
+      {
+        "text": "googlebot",
+        "href": "https://en.wikipedia.org/wiki/Googlebot"
+      },
+      {
+        "text": "CAPTCHA",
+        "href": "https://en.wikipedia.org/wiki/CAPTCHA"
+      },
+      {
+        "text": "application firewalls",
+        "href": "https://en.wikipedia.org/wiki/Application_firewall"
+      },
+      {
+        "text": "honeypot",
+        "href": "https://en.wikipedia.org/wiki/Honeypot_(computing)"
+      },
+      {
+        "text": "Obfuscation",
+        "href": "https://en.wikipedia.org/wiki/Obfuscation"
+      },
+      {
+        "text": "CSS sprites",
+        "href": "https://en.wikipedia.org/wiki/CSS_sprite"
+      },
+      {
+        "text": "accessibility",
+        "href": "https://en.wikipedia.org/wiki/Web_accessibility"
+      },
+      {
+        "text": "screen reader",
+        "href": "https://en.wikipedia.org/wiki/Screen_reader"
+      },
+      {
+        "text": "tarpit",
+        "href": "https://en.wikipedia.org/wiki/Tarpit_(networking)"
+      },
+      {
+        "text": "poison their dataset",
+        "href": "https://en.wikipedia.org/wiki/Data_poisoning"
+      },
+      {
+        "text": "Transport Layer Security",
+        "href": "https://en.wikipedia.org/wiki/Transport_Layer_Security"
+      },
+      {
+        "text": "Google Chrome",
+        "href": "https://en.wikipedia.org/wiki/Google_Chrome"
+      },
+      {
+        "text": "cryptographic ciphers",
+        "href": "https://en.wikipedia.org/wiki/Cipher_suite"
+      },
+      {
+        "text": "Proof of work",
+        "href": "https://en.wikipedia.org/wiki/Proof_of_work"
+      },
+      {
+        "text": "Anubis (software)",
+        "href": "https://en.wikipedia.org/wiki/Anubis_(software)"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=17"
+      },
+      {
+        "text": "",
+        "href": "https://en.wikipedia.org/wiki/File:Crystal_Clear_app_linneighborhood.svg"
+      },
+      {
+        "text": "Internet portal",
+        "href": "https://en.wikipedia.org/wiki/Portal:Internet"
+      },
+      {
+        "text": "Academic journal publishing reform",
+        "href": "https://en.wikipedia.org/wiki/Academic_journal_publishing_reform"
+      },
+      {
+        "text": "Comparison of feed aggregators",
+        "href": "https://en.wikipedia.org/wiki/Comparison_of_feed_aggregators"
+      },
+      {
+        "text": "Data wrangling",
+        "href": "https://en.wikipedia.org/wiki/Data_wrangling"
+      },
+      {
+        "text": "Importer",
+        "href": "https://en.wikipedia.org/wiki/Importer_(computing)"
+      },
+      {
+        "text": "Job wrapping",
+        "href": "https://en.wikipedia.org/wiki/Job_wrapping"
+      },
+      {
+        "text": "Knowledge extraction",
+        "href": "https://en.wikipedia.org/wiki/Knowledge_extraction"
+      },
+      {
+        "text": "OpenSocial",
+        "href": "https://en.wikipedia.org/wiki/OpenSocial"
+      },
+      {
+        "text": "Fake news website",
+        "href": "https://en.wikipedia.org/wiki/Fake_news_website"
+      },
+      {
+        "text": "Spamdexing",
+        "href": "https://en.wikipedia.org/wiki/Spamdexing"
+      },
+      {
+        "text": "Domain name drop list",
+        "href": "https://en.wikipedia.org/wiki/Domain_name_drop_list"
+      },
+      {
+        "text": "Text corpus",
+        "href": "https://en.wikipedia.org/wiki/Text_corpus"
+      },
+      {
+        "text": "Web archiving",
+        "href": "https://en.wikipedia.org/wiki/Web_archiving"
+      },
+      {
+        "text": "Archive.today",
+        "href": "https://en.wikipedia.org/wiki/Archive.today"
+      },
+      {
+        "text": "Category:Web crawlers",
+        "href": "https://en.wikipedia.org/wiki/Category:Web_crawlers"
+      },
+      {
+        "text": "Common Crawl Foundation",
+        "href": "https://en.wikipedia.org/wiki/Common_Crawl_Foundation"
+      },
+      {
+        "text": "Offline reader",
+        "href": "https://en.wikipedia.org/wiki/Offline_reader"
+      },
+      {
+        "text": "Link farm",
+        "href": "https://en.wikipedia.org/wiki/Link_farm"
+      },
+      {
+        "text": "Search engine scraping",
+        "href": "https://en.wikipedia.org/wiki/Search_engine_scraping"
+      },
+      {
+        "text": "edit",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&action=edit&section=18"
+      },
+      {
+        "text": "\"SASSCAL WebSAPI: A Web Scraping Application Programming Interface to Support Access to SASSCAL's Weather Data\"",
+        "href": "https://doi.org/10.5334%2Fdsj-2021-024"
+      },
+      {
+        "text": "doi",
+        "href": "https://en.wikipedia.org/wiki/Doi_(identifier)"
+      },
+      {
+        "text": "ISSN",
+        "href": "https://en.wikipedia.org/wiki/ISSN_(identifier)"
+      },
+      {
+        "text": "1683-1470",
+        "href": "https://search.worldcat.org/issn/1683-1470"
+      },
+      {
+        "text": "S2CID",
+        "href": "https://en.wikipedia.org/wiki/S2CID_(identifier)"
+      },
+      {
+        "text": "237719804",
+        "href": "https://api.semanticscholar.org/CorpusID:237719804"
+      },
+      {
+        "text": "\"Search Engine History.com\"",
+        "href": "http://www.searchenginehistory.com/"
+      },
+      {
+        "text": "\"Jonathon Fletcher: forgotten father of the search engine\"",
+        "href": "https://www.bbc.com/news/technology-23945326"
+      },
+      {
+        "text": "BBC News",
+        "href": "https://en.wikipedia.org/wiki/BBC_News"
+      },
+      {
+        "text": "\"eBay, API's, and the Connected Web\"",
+        "href": "https://thehistoryoftheweb.com/ebay-apis-connected-web/"
+      },
+      {
+        "text": "\"Cloudflare will now, by default, block AI bots from crawling its clients' websites\"",
+        "href": "https://www.technologyreview.com/2025/07/01/1119498/cloudflare-will-now-by-default-block-ai-bots-from-crawling-its-clients-websites/"
+      },
+      {
+        "text": "Archived",
+        "href": "https://web.archive.org/web/20250701104808/https://www.technologyreview.com/2025/07/01/1119498/cloudflare-will-now-by-default-block-ai-bots-from-crawling-its-clients-websites/"
+      },
+      {
+        "text": "\"What Is the Grass Network, and How Much Token Can You Actually Earn Sharing Bandwidth for AI?\"",
+        "href": "https://terabytetriangle.com/en/tutorial/grass-network-decentralized-bandwidth.html"
+      },
+      {
+        "text": "\"LLMs and You: How AI Labs Use the Grass Network | Grass Blog\"",
+        "href": "https://grass.army/llms-and-you-how-ai-labs-use-the-grass-network"
+      },
+      {
+        "text": "\"Collecting and Analyzing User-Generated Content for Decision Support in Marketing Management: An Overview of Methods and Use Cases\"",
+        "href": "https://doi.org/10.1007%2Fs41471-025-00208-7"
+      },
+      {
+        "text": "\"Joint optimization of wrapper generation and template detection\"",
+        "href": "https://web.archive.org/web/20161011080619/https://pdfs.semanticscholar.org/4fb4/3c5a212df751e84c3b2f8d29fabfe56c3616.pdf"
+      },
+      {
+        "text": "10.1145/1281192.1281287",
+        "href": "https://doi.org/10.1145%2F1281192.1281287"
+      },
+      {
+        "text": "ISBN",
+        "href": "https://en.wikipedia.org/wiki/ISBN_(identifier)"
+      },
+      {
+        "text": "9781595936097",
+        "href": "https://en.wikipedia.org/wiki/Special:BookSources/9781595936097"
+      },
+      {
+        "text": "833565",
+        "href": "https://api.semanticscholar.org/CorpusID:833565"
+      },
+      {
+        "text": "the original",
+        "href": "https://pdfs.semanticscholar.org/4fb4/3c5a212df751e84c3b2f8d29fabfe56c3616.pdf"
+      },
+      {
+        "text": "Semantic annotation based web scraping",
+        "href": "http://www.gooseeker.com/en/node/knowledgebase/freeformat"
+      },
+      {
+        "text": "\"Diffbot Is Using Computer Vision to Reinvent the Semantic Web\"",
+        "href": "http://www.xconomy.com/san-francisco/2012/07/25/diffbot-is-using-computer-vision-to-reinvent-the-semantic-web/"
+      },
+      {
+        "text": "\"FAQ about linking – Are website terms of use binding contracts?\"",
+        "href": "https://web.archive.org/web/20020308222536/http://www.chillingeffects.org/linking/faq.cgi#QID596"
+      },
+      {
+        "text": "the original",
+        "href": "http://www.chillingeffects.org/linking/faq.cgi#QID596"
+      },
+      {
+        "text": "\"Symbiotic Relationships: Pragmatic Acceptance of Data Scraping\"",
+        "href": "http://scholarship.law.berkeley.edu/btlj/vol29/iss4/16/"
+      },
+      {
+        "text": "10.15779/Z38B39B",
+        "href": "https://doi.org/10.15779%2FZ38B39B"
+      },
+      {
+        "text": "1086-3818",
+        "href": "https://search.worldcat.org/issn/1086-3818"
+      },
+      {
+        "text": "cite journal",
+        "href": "https://en.wikipedia.org/wiki/Template:Cite_journal"
+      },
+      {
+        "text": "link",
+        "href": "https://en.wikipedia.org/wiki/Category:CS1_maint:_multiple_names:_authors_list"
+      },
+      {
+        "text": "\"Internet Law, Ch. 06: Trespass to Chattels\"",
+        "href": "http://www.tomwbell.com/NetLaw/Ch06.html"
+      },
+      {
+        "text": "\"What are the \"trespass to chattels\" claims some companies or website owners have brought?\"",
+        "href": "https://web.archive.org/web/20020308222536/http://www.chillingeffects.org/linking/faq.cgi#QID460"
+      },
+      {
+        "text": "the original",
+        "href": "http://www.chillingeffects.org/linking/faq.cgi#QID460"
+      },
+      {
+        "text": "\"Ticketmaster Corp. v. Tickets.com, Inc\"",
+        "href": "http://www.tomwbell.com/NetLaw/Ch07/Ticketmaster.html"
+      },
+      {
+        "text": "\"American Airlines v. FareChase\"",
+        "href": "https://web.archive.org/web/20110723131832/http://www.fornova.net/documents/AAFareChase.pdf"
+      },
+      {
+        "text": "the original",
+        "href": "http://www.fornova.net/documents/AAFareChase.pdf"
+      },
+      {
+        "text": "\"American Airlines, FareChase Settle Suit\"",
+        "href": "https://web.archive.org/web/20160305025808/http://www.thefreelibrary.com/American+Airlines,+FareChase+Settle+Suit.-a0103213546"
+      },
+      {
+        "text": "the original",
+        "href": "http://www.thefreelibrary.com/American+Airlines,+FareChase+Settle+Suit.-a0103213546"
+      },
+      {
+        "text": "Detecting and Blocking Site Scraping Attacks",
+        "href": "http://www.imperva.com/docs/WP_Detecting_and_Blocking_Site_Scraping_Attacks.pdf"
+      },
+      {
+        "text": "\"Controversy Surrounds 'Screen Scrapers': Software Helps Users Access Web Sites But Activity by Competitors Comes Under Scrutiny\"",
+        "href": "https://web.archive.org/web/20110211123854/http://library.findlaw.com/2003/Jul/29/132944.html"
+      },
+      {
+        "text": "the original",
+        "href": "http://library.findlaw.com/2003/Jul/29/132944.html"
+      },
+      {
+        "text": "\"CVENT, Inc. v. Eventbrite, Inc., et al\"",
+        "href": "https://web.archive.org/web/20130921054619/http://www.fornova.net/documents/Cvent.pdf"
+      },
+      {
+        "text": "the original",
+        "href": "http://www.fornova.net/documents/Cvent.pdf"
+      },
+      {
+        "text": "\"QVC Inc. v. Resultly LLC, No. 14-06714 (E.D. Pa. filed Nov. 24, 2014)\"",
+        "href": "https://www.scribd.com/doc/249068700/LinkedIn-v-Resultly-LLC-Complaint?secret_password=pEVKDbnvhQL52oKfdrmT"
+      },
+      {
+        "text": "\"QVC Sues Shopping App for Web Scraping That Allegedly Triggered Site Outage\"",
+        "href": "http://newmedialaw.proskauer.com/2014/12/05/qvc-sues-shopping-app-for-web-scraping-that-allegedly-triggered-site-outage/"
+      },
+      {
+        "text": "\"Did Iqbal/Twombly Raise the Bar for Browsewrap Claims?\"",
+        "href": "https://web.archive.org/web/20110723132015/http://www.fornova.net/documents/pblog-bna-com.pdf"
+      },
+      {
+        "text": "the original",
+        "href": "http://www.fornova.net/documents/pblog-bna-com.pdf"
+      },
+      {
+        "text": "\"Can Scraping Non-Infringing Content Become Copyright Infringement... Because Of How Scrapers Work? | Techdirt\"",
+        "href": "https://www.techdirt.com/articles/20090605/2228205147.shtml"
+      },
+      {
+        "text": "\"Facebook v. Power Ventures\"",
+        "href": "https://www.eff.org/cases/facebook-v-power-ventures"
+      },
+      {
+        "text": "\"U.S. Supreme Court revives LinkedIn bid to shield personal data\"",
+        "href": "https://www.reuters.com/technology/us-supreme-court-revives-linkedin-bid-shield-personal-data-2021-06-14/"
+      },
+      {
+        "text": "Reuters",
+        "href": "https://en.wikipedia.org/wiki/Reuters"
+      },
+      {
+        "text": "\"Web scraping is legal, US appeals court reaffirms\"",
+        "href": "https://techcrunch.com/2022/04/18/web-scraping-legal-court/"
+      },
+      {
+        "text": "\"UDSKRIFT AF SØ- & HANDELSRETTENS DOMBOG\"",
+        "href": "https://web.archive.org/web/20071012005033/http://www.bvhd.dk/uploads/tx_mocarticles/S_-_og_Handelsrettens_afg_relse_i_Ofir-sagen.pdf"
+      },
+      {
+        "text": "the original",
+        "href": "http://www.bvhd.dk/uploads/tx_mocarticles/S_-_og_Handelsrettens_afg_relse_i_Ofir-sagen.pdf"
+      },
+      {
+        "text": "\"High Court of Ireland Decisions >> Ryanair Ltd -v- Billigfluege.de GMBH 2010 IEHC 47 (26 February 2010)\"",
+        "href": "http://www.bailii.org/ie/cases/IEHC/2010/H47.html"
+      },
+      {
+        "text": "\"Intellectual Property: Website Terms of Use\"",
+        "href": "https://web.archive.org/web/20120624103316/http://www.lkshields.ie/htmdocs/publications/newsletters/update26/update26_03.htm"
+      },
+      {
+        "text": "the original",
+        "href": "http://www.lkshields.ie/htmdocs/publications/newsletters/update26/update26_03.htm"
+      },
+      {
+        "text": "\"La réutilisation des données publiquement accessibles en ligne à des fins de démarchage commercial | CNIL\"",
+        "href": "https://www.cnil.fr/fr/la-reutilisation-des-donnees-publiquement-accessibles-en-ligne-des-fins-de-demarchage-commercial"
+      },
+      {
+        "text": "\"Can You Still Perform Web Scraping With The New CNIL Guidelines?\"",
+        "href": "https://medium.com/@finddatalab/can-you-still-perform-web-scraping-with-the-new-cnil-guidelines-bf3e20d0edc2"
+      },
+      {
+        "text": "\"Spam Act 2003: An overview for business\"",
+        "href": "https://web.archive.org/web/20191203113701/https://www.lloyds.com/~/media/5880dae185914b2487bed7bd63b96286.ashx"
+      },
+      {
+        "text": "the original",
+        "href": "https://www.lloyds.com/~/media/5880dae185914b2487bed7bd63b96286.ashx"
+      },
+      {
+        "text": "\"Spam Act 2003: A practical guide for business\"",
+        "href": "http://www.webstartdesign.com.au/spam_business_practical_guide.pdf"
+      },
+      {
+        "text": "\"Web Scraping for Beginners: A Guide 2024\"",
+        "href": "https://proxyway.com/guides/what-is-web-scraping"
+      },
+      {
+        "text": "Breaking Fraud & Bot Detection Solutions",
+        "href": "https://s3.us-west-2.amazonaws.com/research-papers-mynk/Breaking-Fraud-And-Bot-Detection-Solutions.pdf"
+      },
+      {
+        "text": "\"AI haters build tarpits to trap and trick AI scrapers that ignore robots.txt\"",
+        "href": "https://arstechnica.com/tech-policy/2025/01/ai-haters-build-tarpits-to-trap-and-trick-ai-scrapers-that-ignore-robots-txt/"
+      },
+      {
+        "text": "\"JA3 - A method for profiling SSL/TLS Clients\"",
+        "href": "https://github.com/salesforce/ja3"
+      },
+      {
+        "text": "\"What Is Web Scraping?\"",
+        "href": "https://hasdata.com/blog/web-scraping#how-web-scraping-actually-works"
+      },
+      {
+        "text": "Category",
+        "href": "https://en.wikipedia.org/wiki/Help:Category"
+      },
+      {
+        "text": "Web scraping",
+        "href": "https://en.wikipedia.org/wiki/Category:Web_scraping"
+      },
+      {
+        "text": "Articles with short description",
+        "href": "https://en.wikipedia.org/wiki/Category:Articles_with_short_description"
+      },
+      {
+        "text": "Short description is different from Wikidata",
+        "href": "https://en.wikipedia.org/wiki/Category:Short_description_is_different_from_Wikidata"
+      },
+      {
+        "text": "Wikipedia articles in need of updating from November 2026",
+        "href": "https://en.wikipedia.org/wiki/Category:Wikipedia_articles_in_need_of_updating_from_November_2026"
+      },
+      {
+        "text": "All Wikipedia articles in need of updating",
+        "href": "https://en.wikipedia.org/wiki/Category:All_Wikipedia_articles_in_need_of_updating"
+      },
+      {
+        "text": "Articles needing additional references from April 2023",
+        "href": "https://en.wikipedia.org/wiki/Category:Articles_needing_additional_references_from_April_2023"
+      },
+      {
+        "text": "All articles needing additional references",
+        "href": "https://en.wikipedia.org/wiki/Category:All_articles_needing_additional_references"
+      },
+      {
+        "text": "Articles with multiple maintenance issues",
+        "href": "https://en.wikipedia.org/wiki/Category:Articles_with_multiple_maintenance_issues"
+      },
+      {
+        "text": "Articles needing cleanup from October 2025",
+        "href": "https://en.wikipedia.org/wiki/Category:Articles_needing_cleanup_from_October_2025"
+      },
+      {
+        "text": "All pages needing cleanup",
+        "href": "https://en.wikipedia.org/wiki/Category:All_pages_needing_cleanup"
+      },
+      {
+        "text": "Articles containing how-to sections",
+        "href": "https://en.wikipedia.org/wiki/Category:Articles_containing_how-to_sections"
+      },
+      {
+        "text": "Articles with limited geographic scope from October 2015",
+        "href": "https://en.wikipedia.org/wiki/Category:Articles_with_limited_geographic_scope_from_October_2015"
+      },
+      {
+        "text": "United States-centric",
+        "href": "https://en.wikipedia.org/wiki/Category:United_States-centric"
+      },
+      {
+        "text": "All articles with unsourced statements",
+        "href": "https://en.wikipedia.org/wiki/Category:All_articles_with_unsourced_statements"
+      },
+      {
+        "text": "Articles with unsourced statements from April 2023",
+        "href": "https://en.wikipedia.org/wiki/Category:Articles_with_unsourced_statements_from_April_2023"
+      },
+      {
+        "text": "CS1 Danish-language sources (da)",
+        "href": "https://en.wikipedia.org/wiki/Category:CS1_Danish-language_sources_(da)"
+      },
+      {
+        "text": "CS1 French-language sources (fr)",
+        "href": "https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr)"
+      },
+      {
+        "text": "Parsoid",
+        "href": "https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid"
+      },
+      {
+        "text": "Creative Commons Attribution-ShareAlike 4.0 License",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License"
+      },
+      {
+        "text": "Terms of Use",
+        "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use"
+      },
+      {
+        "text": "Privacy Policy",
+        "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy"
+      },
+      {
+        "text": "Wikimedia Foundation, Inc.",
+        "href": "https://wikimediafoundation.org/"
+      },
+      {
+        "text": "Disclaimers",
+        "href": "https://en.wikipedia.org/wiki/Wikipedia:General_disclaimer"
+      },
+      {
+        "text": "Legal & safety contacts",
+        "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information"
+      },
+      {
+        "text": "Code of Conduct",
+        "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct"
+      },
+      {
+        "text": "Developers",
+        "href": "https://developer.wikimedia.org"
+      },
+      {
+        "text": "Statistics",
+        "href": "https://stats.wikimedia.org/#/en.wikipedia.org"
+      },
+      {
+        "text": "Cookie statement",
+        "href": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement"
+      },
+      {
+        "text": "Mobile view",
+        "href": "https://en.wikipedia.org/w/index.php?title=Web_scraping&mobileaction=toggle_view_mobile"
+      },
+      {
+        "text": "",
+        "href": "https://www.wikimedia.org/"
+      },
+      {
+        "text": "",
+        "href": "https://www.mediawiki.org/"
+      }
+    ],
+    "text": "Web scraping - Wikipedia\nJump to content\nFrom Wikipedia, the free encyclopedia\nMethod of extracting data from websites\nFor broader coverage of this topic, see\nData scraping\n.\n\"Web scraper\" redirects here. For websites that scrape content, see\nScraper site\n.\nThis article has multiple issues.\nPlease help\nimprove it\nor discuss these issues on the\ntalk page\n.\n(\nLearn how and when to remove these messages\n)\nThis article needs to be\nupdated\n.\nPlease help update this article to reflect recent events or newly available information.\n(\nNovember 2026\n)\nThis article\nneeds\nmore citations\n.\nPlease help\nimprove this article\nby\nadding citations to reliable sources\n. Unsourced material may be challenged and\nremoved\n.\nFind sources:\n\"Web scraping\"\n–\nnews\n·\nnewspapers\n·\nbooks\n·\nscholar\n·\nJSTOR\n(\nApril 2023\n)\n(\nLearn how and when to remove this message\n)\n(\nLearn how and when to remove this message\n)\nWeb scraping\n,\nweb harvesting\n, or\nweb data extraction\nis\ndata scraping\nused for\nextracting data\nfrom\nwebsites\n.\n[\n1\n]\nWeb scraping software may directly access the\nWorld Wide Web\nusing the\nHypertext Transfer Protocol\n(HTTP) or a\nweb browser\n. While web scraping can be done manually by a software user, the term typically refers to automated processes implemented using a\nbot\nor\nweb crawler\n. It is a form of copying in which specific data is gathered and copied from the web, typically into a central local\ndatabase\nor\nspreadsheet\n, for later\nretrieval\nor\nanalysis\n.\nScraping a web page involves fetching it and then extracting data from it. Fetching is the downloading of a page (which a browser does when a user views a page). Therefore, web crawling is a main component of web scraping, to fetch pages for later processing. Having fetched, extraction can take place. The content of a page may be\nparsed\n, searched and reformatted, and its data copied into a spreadsheet or loaded into a database. Web scrapers typically take something out of a page, to make use of it for another purpose somewhere else. An example would be finding and copying names and telephone numbers, companies and their\nURLs\n, or email addresses to a list (\ncontact scraping\n). Another example is collecting competitors product prices for marketing purposes, which can involve gathering large-scale pricing datasets from\ne-commerce\nwebsites and analysing them using\ndata science\ntechniques such as\ntrend analysis\n,\npredictive modelling\n, and competitive\nbenchmarking\n.\nContact scraping\nis a type of web scraping that is used as a component of applications used for\nweb indexing\n,\nweb mining\n, and\ndata mining\n, online price change monitoring and\nprice comparison\n,\nproduct review\nscraping (to watch the competition), gathering\nreal estate listings\n, weather data monitoring,\nwebsite change detection\n, research, tracking online presence and reputation,\nweb mashup\n, and\nweb data integration\n.\nWeb pages\nare built using text-based\nmarkup languages\n(\nHTML\nand\nXHTML\n), and frequently contain a wealth of data in text form. However, most web pages are designed for human\nend-users\nand not for ease of automated use. As a result, specialized tools and software have been developed to facilitate the scraping of web pages. Web scraping applications include\nmarket research\n,\nprice comparison\n, content monitoring and\nartificial intelligence\n. Businesses rely on web scraping services to efficiently gather and use this data.\nThere are methods that some websites use to prevent web scraping, such as detecting and disallowing bots from crawling (viewing) their pages. In response, web scraping systems use techniques involving\nDOM\nparsing,\ncomputer vision\n, and\nnatural language processing\nto simulate human-like browsing to enable gathering web page content for offline parsing.\nHistory\n[\nedit\n]\nAfter the\nbirth of the World Wide Web\nin 1989, the first\nweb robot\n,\n[\n2\n]\nWorld Wide Web Wanderer\n, was created in June 1993, which was intended only to measure the size of the web.\nIn December 1993, the first crawler-based web\nsearch engine\n,\nJumpStation\n, was launched.\n[\n3\n]\nAs there were fewer websites available on the web, search engines at that time used to rely on human administrators to collect and format links. In comparison, Jump Station was the first WWW search engine to rely on a web robot.\nIn 2000, the first Web\nAPI\nand\nAPI\ncrawler were created. In 2000,\nSalesforce\nand\neBay\nlaunched their own API, with which programmers could access and download some of the data available to the public.\n[\n4\n]\nSince then, many websites offer web APIs for people to access their public database.\nIn the mid 2020s, the web scrapers of\nLLM\nvendors have become a major source of\nweb traffic\n, using distributed web crawling to avoid detection.\n[\n5\n]\n[\n6\n]\n[\n7\n]\nTechniques\n[\nedit\n]\nThis section\ncontains\ninstructions or advice\n.\nWikipedia is not a guidebook; please help\nrewrite such content\nto be encyclopedic or move it to\nWikiversity\n,\nWikibooks\n, or\nWikivoyage\n.\n(\nOctober 2025\n)\n(\nLearn how and when to remove this message\n)\nData extraction techniques range from manual collection to sophisticated automated systems. Web scraping tools can be code-based or no-code. Commercial no-code tools use visual interfaces to configure data collection.\n[\n8\n]\nAdvanced methods analyze the underlying structure of web pages to transform unstructured content into a\nmachine-readable format\n. These techniques use\ntext processing\nor\nartificial intelligence\n, aligning with the technical goals of the\nSemantic Web\n.\nHuman copy-and-paste\n[\nedit\n]\nThe simplest form of web scraping is manual copying and pasting of data from a web page into a text file or spreadsheet. This approach requires no technical tools and can be used when automated scraping is blocked by website restrictions or when human judgment is necessary to interpret complex content. However, manual scraping is highly inefficient for large datasets, as it is time-consuming, prone to human error, and mentally exhausting. For this reason, it is generally considered impractical compared to automated methods, except in cases where automation is not feasible.\nText pattern matching\n[\nedit\n]\nA simple approach to extract information from web pages is to use the UNIX\ngrep\ncommand or\nregular expression\n-matching facilities of programming languages (for instance\nPerl\nor\nPython\n), in order to find text matching a specified pattern.\nHTTP programming\n[\nedit\n]\nStatic\nand\ndynamic web pages\ncan be retrieved by posting HTTP requests to the remote web server using\nsocket programming\n.\nHTML parsing\n[\nedit\n]\nMany websites have large collections of pages generated dynamically from an underlying structured source, like a database. Data of the same category are typically encoded into similar pages by a common script or template. In data mining, a program that detects such templates in a particular information source, extracts its content, and translates it into a relational form, is called a\nwrapper\n. Wrapper generation algorithms assume that input pages of a wrapper induction system conform to a common template and that they can be easily identified in terms of a URL common scheme.\n[\n9\n]\nMoreover, some\nsemi-structured data\nquery languages, such as\nXQuery\nand the HTQL, can be used to parse HTML pages and to retrieve and transform page content.\nDOM parsing\n[\nedit\n]\nFurther information:\nDocument Object Model\nBy using a program such as\nSelenium\nor\nPlaywright\n, developers can control a web browser such as\nChrome\nor\nFirefox\nto load, navigate, and retrieve data from websites. This method can be especially useful for scraping data from dynamic sites since a web browser will fully load each page. Once an entire page is loaded, developers can access and parse the\nDOM\nusing an expression language such as\nXPath\n.\nVertical aggregation\n[\nedit\n]\nThere are several companies that have developed vertical specific harvesting platforms. These platforms create and monitor a multitude of \"bots\" for specific verticals with no \"man in the loop\" (no direct human involvement), and no work related to a specific target site. The preparation involves establishing the knowledge base for the entire vertical and then the platform creates the bots automatically. The platform's robustness is measured by the quality of the information it retrieves (usually number of fields) and its scalability (how quick it can scale up to hundreds or thousands of sites). This scalability is mostly used to target the\nLong Tail\nof sites that common aggregators find complicated or too labor-intensive to harvest content from.\nSemantic annotation recognizing\n[\nedit\n]\nThe pages being scraped may embrace\nmetadata\nor semantic markups and annotations, which can be used to locate specific data snippets. If the annotations are embedded in the pages, as\nMicroformat\ndoes, this technique can be viewed as a special case of DOM parsing. In another case, the annotations, organized into a semantic layer,\n[\n10\n]\nare stored and managed separately from the web pages, so the scrapers can retrieve data schema and instructions from this layer before scraping the pages.\nComputer vision web-page analysis\n[\nedit\n]\nThere are efforts using\nmachine learning\nand\ncomputer vision\nthat attempt to identify and extract information from web pages by interpreting pages visually as a human being might.\n[\n11\n]\nLegal issues\n[\nedit\n]\nThe examples and perspectives in this section\ndeal primarily with the United States and do not represent a\nworldwide view\nof the subject\n.\nYou may\nimprove this section\n, discuss the issue on the\ntalk page\n, or create a new section, as appropriate.\n(\nOctober 2015\n)\n(\nLearn how and when to remove this message\n)\nThe legality of web scraping varies across the world. In general, web scraping may be against the\nterms of service\nof some websites, but the enforceability of these terms is unclear.\n[\n12\n]\nUnited States\n[\nedit\n]\nIn the United States, website owners can use three major\nlegal claims\nto prevent undesired web scraping: (1) copyright infringement (compilation), (2) violation of the\nComputer Fraud and Abuse Act\n(\"CFAA\"), and (3)\ntrespass to chattel\n.\n[\n13\n]\nHowever, the effectiveness of these claims relies upon meeting various criteria, and the case law is still evolving. For example, with regard to copyright, while outright duplication of original expression will in many cases be illegal, in the United States the courts ruled in\nFeist Publications v. Rural Telephone Service\nthat duplication of facts is allowable.\nU.S. courts have acknowledged that users of \"scrapers\" or \"robots\" may be held liable for committing\ntrespass to chattels\n,\n[\n14\n]\n[\n15\n]\nwhich involves a computer system itself being considered personal property upon which the user of a scraper is trespassing. The best known of these cases,\neBay v. Bidder's Edge\n, resulted in an injunction ordering Bidder's Edge to stop accessing, collecting, and indexing auctions from the eBay web site. This case involved automatic placing of bids, known as\nauction sniping\n. However, in order to succeed on a claim of trespass to\nchattels\n, the\nplaintiff\nmust demonstrate that the\ndefendant\nintentionally and without authorization interfered with the plaintiff's possessory interest in the computer system and that the defendant's unauthorized use caused damage to the plaintiff. Not all cases of web spidering brought before the courts have been considered trespass to chattels.\n[\n16\n]\nOne of the first major tests of\nscreen scraping\ninvolved\nAmerican Airlines\n(AA), and a firm called FareChase.\n[\n17\n]\nAA successfully obtained an\ninjunction\nfrom a Texas trial court, stopping FareChase from selling software that enables users to compare online fares if the software also searches AA's website. The airline argued that FareChase's websearch software trespassed on AA's servers when it collected the publicly available data. FareChase filed an appeal in March 2003. By June, FareChase and AA agreed to settle and the appeal was dropped.\n[\n18\n]\nSouthwest Airlines\nhas also challenged screen-scraping practices, and has involved both FareChase and another firm, Outtask, in a legal claim. Southwest Airlines charged that the screen-scraping is Illegal since it is an example of \"Computer Fraud and Abuse\" and has led to \"Damage and Loss\" and \"Unauthorized Access\" of Southwest's site. It also constitutes \"Interference with Business Relations\", \"Trespass\", and \"Harmful Access by Computer\". They also claimed that screen-scraping constitutes what is legally known as \"Misappropriation and Unjust Enrichment\", as well as being a breach of the web site's user agreement. Outtask denied all these claims, claiming that the prevailing law, in this case, should be\nUS Copyright law\nand that under copyright, the pieces of information being scraped would not be subject to copyright protection. Although the cases were never resolved in the\nSupreme Court of the United States\n, FareChase was eventually shuttered by parent company\nYahoo!\n, and Outtask was purchased by travel expense company Concur.\n[\n19\n]\nIn 2012, a startup called 3Taps scraped classified housing ads from Craigslist. Craigslist sent 3Taps a cease-and-desist letter and blocked their IP addresses and later sued, in\nCraigslist v. 3Taps\n. The court held that the cease-and-desist letter and IP blocking was sufficient for Craigslist to properly claim that 3Taps had violated the\nComputer Fraud and Abuse Act\n(CFAA).\nAlthough these are early scraping decisions, and the theories of liability are not uniform, it is difficult to ignore a pattern emerging that the courts are prepared to protect proprietary content on commercial sites from uses which are undesirable to the owners of such sites. However, the degree of protection for such content is not settled and will depend on the type of access made by the scraper, the amount of information accessed and copied, the degree to which the access adversely affects the site owner's system and the types and manner of prohibitions on such conduct.\n[\n20\n]\nWhile the law in this area becomes more settled, entities contemplating using scraping programs to access a public web site should also consider whether such action is authorized by reviewing the terms of use and other terms or notices posted on or made available through the site. In\nCvent Inc.\nv.\nEventbrite Inc.\n(2010), the United States\ndistrict court for the eastern district of Virginia\n, ruled that the terms of use should be brought to the users' attention in order for a\nbrowsewrap\ncontract or license to be enforceable.\n[\n21\n]\nIn a 2014 case, filed in the\nUnited States District Court for the Eastern District of Pennsylvania\n,\n[\n22\n]\ne-commerce site\nQVC\nobjected to the Pinterest-like shopping aggregator Resultly's 'scraping of QVC's site for real-time pricing data. QVC alleges that Resultly \"excessively crawled\" QVC's retail site (allegedly sending 200-300 search requests to QVC's website per minute, sometimes to up to 36,000 requests per minute) which caused QVC's site to crash for two days, resulting in lost sales for QVC.\n[\n23\n]\nQVC's complaint alleges that the defendant disguised its web crawler to mask its source IP address and thus prevented QVC from quickly repairing the problem. This is a particularly interesting scraping case because QVC is seeking damages for the unavailability of their website, which QVC claims was caused by Resultly.\nIn the plaintiff's web site during the period of this trial, the terms of use link are displayed among all the links of the site, at the bottom of the page as most sites on the internet. This ruling contradicts the Irish ruling described below. The court also rejected the plaintiff's argument that the browse-wrap restrictions were enforceable in view of Virginia's adoption of the Uniform Computer Information Transactions Act (UCITA)—a uniform law that many believed was in favor on common browse-wrap contracting practices.\n[\n24\n]\nIn\nFacebook, Inc. v. Power Ventures, Inc.\n, a district court ruled in 2012 that Power Ventures could not scrape Facebook pages on behalf of a Facebook user. The case is on appeal, and the\nElectronic Frontier Foundation\nfiled a brief in 2015 asking that it be overturned.\n[\n25\n]\n[\n26\n]\nIn\nAssociated Press v. Meltwater U.S. Holdings, Inc.\n, a court in the US held Meltwater liable for scraping and republishing news information from the Associated Press, but a court in the United Kingdom held in favor of Meltwater.\nThe\nNinth Circuit\nruled in 2019 that web scraping did not violate the CFAA in\nhiQ Labs v. LinkedIn\n. The case was appealed to the\nUnited States Supreme Court\n, which returned the case to the Ninth Circuit to reconsider the case in light of the 2021 Supreme Court decision in\nVan Buren v. United States\nwhich narrowed the applicability of the CFAA.\n[\n27\n]\nOn this review, the Ninth Circuit upheld their prior decision.\n[\n28\n]\nInternet Archive\ncollects and distributes a significant number of publicly available web pages without being considered to be in violation of copyright laws.\n[\ncitation needed\n]\nEuropean Union\n[\nedit\n]\nIn February 2006, the\nDanish Maritime and Commercial Court\n(Copenhagen) ruled that systematic crawling, indexing, and deep linking by portal site\nofir.dk\nof real estate site\nHome.dk\ndoes not conflict with Danish law or the database directive of the European Union.\n[\n29\n]\nIn a February 2010 case complicated by matters of jurisdiction, Ireland's High Court delivered a verdict that illustrates the\ninchoate\nstate of developing case law. In the case of\nRyanair Ltd v Billigfluege.de GmbH\n, Ireland's High Court ruled\nRyanair\n's \"\nclick-wrap\n\" agreement to be legally binding. In contrast to the findings of the United States District Court Eastern District of Virginia and those of the Danish Maritime and Commercial Court, Justice\nMichael Hanna\nruled that the hyperlink to Ryanair's terms and conditions was plainly visible, and that placing the onus on the user to agree to terms and conditions in order to gain access to online services is sufficient to comprise a contractual relationship.\n[\n30\n]\nThe decision is under appeal in Ireland's Supreme Court.\n[\n31\n]\nOn April 30, 2020, the French Data Protection Authority (CNIL) released new guidelines on web scraping.\n[\n32\n]\nThe CNIL guidelines made it clear that publicly available data is still personal data and cannot be repurposed without the knowledge of the person to whom that data belongs.\n[\n33\n]\nAustralia\n[\nedit\n]\nIn Australia, the\nSpam Act 2003\noutlaws some forms of web harvesting, although this only applies to email addresses.\n[\n34\n]\n[\n35\n]\nIndia\n[\nedit\n]\nBesides a few cases dealing with IPR infringement, Indian courts have not expressly ruled on the legality of web scraping. However, since all common forms of electronic contracts are enforceable in India, violating the terms of use prohibiting data scraping will be a violation of the contract law. It will also violate the\nInformation Technology Act, 2000\n, which penalizes unauthorized access to a computer resource or extracting data from a computer resource.\nMethods to prevent web scraping\n[\nedit\n]\nThe administrator of a website can use various measures to stop or slow a bot. Some techniques include:\nBlocking an\nIP address\neither manually or based on criteria such as\ngeolocation\nand\nDNSRBL\n. This will also block all browsing from that address and is ineffective against distributed web crawling.\n[\n6\n]\nDisabling any\nweb service\nAPI\nthat the website's system might expose.\nBots sometimes declare who they are (using\nuser agent\nstrings\n) and can be blocked on that basis using\nrobots.txt\n; '\ngooglebot\n' is an example. Other bots make no distinction between themselves and a human using a browser.\nBots can be blocked by monitoring excess traffic.\nBots can sometimes be blocked with tools to verify that it is a real person accessing the site, like a\nCAPTCHA\n. Bots are sometimes coded to explicitly break specific CAPTCHA patterns or may employ third-party services that use human labor to read and respond in real-time to CAPTCHA challenges. They can be triggered because the bot is: 1) making too many requests in a short time, 2) using low-quality proxies, or 3) not covering the web scraper’s fingerprint properly.\n[\n36\n]\nCommercial anti-bot services: Companies offer anti-bot and anti-scraping services for websites. A few web\napplication firewalls\nhave limited bot detection capabilities as well. However, many such solutions are not very effective.\n[\n37\n]\nLocating bots with a\nhoneypot\nor other method to identify the IP addresses of automated crawlers.\nObfuscation\nusing\nCSS sprites\nto display such data as telephone numbers or email addresses, at the cost of\naccessibility\nto\nscreen reader\nusers.\nBecause bots rely on consistency in the front-end code of a target website, adding small variations to the HTML/CSS surrounding important data and navigation elements would require more human involvement in the initial set up of a bot and if done effectively may render the target website too difficult to scrape due to the diminished ability to automate the scraping process.\nWebsites can declare if crawling is allowed or not in the\nrobots.txt\nfile and allow partial access, limit the crawl rate, specify the optimal time to crawl and more.\nTrapping bots in a\ntarpit\n, feeding them nonsensical data to\npoison their dataset\n. This method is particularly effective against bots which ignore robots.txt files.\n[\n38\n]\nTLS Fingerprinting: Modern security systems analyze the\nTransport Layer Security\n(TLS) handshake to identify the client application. Different clients (e.g.,\nGoogle Chrome\nvs. a\nPython\nscript) send\ncryptographic ciphers\nand extensions in unique orders. This creates a unique \"fingerprint\" (such as a JA3 signature) that allows servers to detect and block automated scripts regardless of their\nIP address\n.\n[\n39\n]\n[\n40\n]\nProof of work\nchallenge like\nAnubis (software)\n.\nSee also\n[\nedit\n]\nInternet portal\nAcademic journal publishing reform\nComparison of feed aggregators\nData scraping\nData wrangling\nImporter\nJob wrapping\nKnowledge extraction\nOpenSocial\nScraper site\nFake news website\nSpamdexing\nDomain name drop list\nText corpus\nWeb archiving\nArchive.today\nWeb crawler\nCategory:Web crawlers\nCommon Crawl Foundation\nOffline reader\nLink farm\n(blog network)\nSearch engine scraping\nReferences\n[\nedit\n]\n↑\nThapelo, Tsaone Swaabow; Namoshe, Molaletsa; Matsebe, Oduetse; Motshegwa, Tshiamo; Bopape, Mary-Jane Morongwa (2021-07-28).\n\"SASSCAL WebSAPI: A Web Scraping Application Programming Interface to Support Access to SASSCAL's Weather Data\"\n.\nData Science Journal\n.\n20\n24.\ndoi\n:\n10.5334/dsj-2021-024\n.\nISSN\n1683-1470\n.\nS2CID\n237719804\n.\n↑\n\"Search Engine History.com\"\n.\nSearch Engine History\n. Retrieved\nNovember 26,\n2019\n.\n↑\nMiller, Joe (2013-09-04).\n\"Jonathon Fletcher: forgotten father of the search engine\"\n.\nBBC News\n. Retrieved\n2026-11-28\n.\n↑\n\"eBay, API's, and the Connected Web\"\n.\nTHE HISTORY OF THE WEB\n. 3 September 1995\n. Retrieved\nJune 23,\n2025\n.\n↑\npage, Peter Hallarchive.\n\"Cloudflare will now, by default, block AI bots from crawling its clients' websites\"\n.\nMIT Technology Review\n.\nArchived\nfrom the original on 2025-07-01\n. Retrieved\n2026-07-23\n.\n1\n2\n\"What Is the Grass Network, and How Much Token Can You Actually Earn Sharing Bandwidth for AI?\"\n.\nTerabyteTriangle\n. 2026-05-30\n. Retrieved\n2026-07-23\n.\n↑\n\"LLMs and You: How AI Labs Use the Grass Network | Grass Blog\"\n.\nGrassArmy\n. Retrieved\n2026-07-23\n.\n↑\nBaier, Daniel; Decker, Reinhold; Asenova, Yana (2025-03-12).\n\"Collecting and Analyzing User-Generated Content for Decision Support in Marketing Management: An Overview of Methods and Use Cases\"\n.\nSchmalenbach Journal of Business Research\n.\n77\n:\n419–\n455.\ndoi\n:\n10.1007/s41471-025-00208-7\n.\n↑\nSong, Ruihua; Microsoft Research (Sep 14, 2007).\n\"Joint optimization of wrapper generation and template detection\"\n(\n(PDF)\n)\n.\nProceedings of the 13th ACM SIGKDD international conference on Knowledge discovery and data mining\n. p.\n894.\ndoi\n:\n10.1145/1281192.1281287\n.\nISBN\n9781595936097\n.\nS2CID\n833565\n. Archived from\nthe original\non October 11, 2016.\n↑\nSemantic annotation based web scraping\n↑\nRoush, Wade (2012-07-25).\n\"Diffbot Is Using Computer Vision to Reinvent the Semantic Web\"\n.\nXconomy\n. www.xconomy.com\n. Retrieved\n2013-03-15\n.\n↑\n\"FAQ about linking\n– Are website terms of use binding contracts?\"\n. www.chillingeffects.org. 2007-08-20. Archived from\nthe original\non 2002-03-08\n. Retrieved\n2007-08-20\n.\n↑\nKenneth, Hirschey, Jeffrey (2014-01-01).\n\"Symbiotic Relationships: Pragmatic Acceptance of Data Scraping\"\n.\nBerkeley Technology Law Journal\n.\n29\n(4).\ndoi\n:\n10.15779/Z38B39B\n.\nISSN\n1086-3818\n.\n{{\ncite journal\n}}\n: CS1 maint: multiple names: authors list (\nlink\n)\n↑\n\"Internet Law, Ch. 06: Trespass to Chattels\"\n. www.tomwbell.com. 2007-08-20\n. Retrieved\n2007-08-20\n.\n↑\n\"What are the \"trespass to chattels\" claims some companies or website owners have brought?\"\n. www.chillingeffects.org. 2007-08-20. Archived from\nthe original\non 2002-03-08\n. Retrieved\n2007-08-20\n.\n↑\n\"Ticketmaster Corp. v. Tickets.com, Inc\"\n. 2007-08-20\n. Retrieved\n2007-08-20\n.\n↑\n\"American Airlines v. FareChase\"\n(PDF)\n. 2007-08-20. Archived from\nthe original\n(PDF)\non 2011-07-23\n. Retrieved\n2007-08-20\n.\n↑\n\"American Airlines, FareChase Settle Suit\"\n. The Free Library. 2003-06-13. Archived from\nthe original\non 2016-03-05\n. Retrieved\n2012-02-26\n.\n↑\nImperva (2011).\nDetecting and Blocking Site Scraping Attacks\n. Imperva white paper.\n↑\nAdler, Kenneth A. (2003-07-29).\n\"Controversy Surrounds 'Screen Scrapers': Software Helps Users Access Web Sites But Activity by Competitors Comes Under Scrutiny\"\n. Archived from\nthe original\non 2011-02-11\n. Retrieved\n2010-10-27\n.\n↑\n\"CVENT, Inc. v. Eventbrite, Inc., et al\"\n(PDF)\n. 2014-11-24. Archived from\nthe original\n(PDF)\non 2013-09-21\n. Retrieved\n2015-11-05\n.\n↑\n\"QVC Inc. v. Resultly LLC, No. 14-06714 (E.D. Pa. filed Nov. 24, 2014)\"\n.\nUnited States District Court for the Eastern District of Pennsylvania\n. Retrieved\n5 November\n2015\n.\n↑\nNeuburger, Jeffrey D (5 December 2014).\n\"QVC Sues Shopping App for Web Scraping That Allegedly Triggered Site Outage\"\n.\nThe National Law Review\n. Proskauer Rose LLP\n. Retrieved\n5 November\n2015\n.\n↑\n\"Did Iqbal/Twombly Raise the Bar for Browsewrap Claims?\"\n(PDF)\n. 2010-09-17. Archived from\nthe original\n(PDF)\non 2011-07-23\n. Retrieved\n2010-10-27\n.\n↑\n\"Can Scraping Non-Infringing Content Become Copyright Infringement... Because Of How Scrapers Work? | Techdirt\"\n.\nTechdirt\n. 2009-06-10\n. Retrieved\n2016-05-24\n.\n↑\n\"Facebook v. Power Ventures\"\n.\nElectronic Frontier Foundation\n. July 2011\n. Retrieved\n2016-05-24\n.\n↑\nChung, Andrew (June 14, 2021).\n\"U.S. Supreme Court revives LinkedIn bid to shield personal data\"\n.\nReuters\n. Retrieved\nJune 14,\n2021\n.\n↑\nWhittaker, Zack (18 April 2022).\n\"Web scraping is legal, US appeals court reaffirms\"\n.\nTechCrunch\n.\n↑\n\"UDSKRIFT AF SØ- & HANDELSRETTENS DOMBOG\"\n(PDF)\n(in Danish). bvhd.dk. 2006-02-24. Archived from\nthe original\n(PDF)\non 2007-10-12\n. Retrieved\n2007-05-30\n.\n↑\n\"High Court of Ireland Decisions >> Ryanair Ltd -v- Billigfluege.de GMBH 2010 IEHC 47 (26 February 2010)\"\n. British and Irish Legal Information Institute. 2010-02-26\n. Retrieved\n2012-04-19\n.\n↑\nMatthews, Áine (June 2010).\n\"Intellectual Property: Website Terms of Use\"\n.\nIssue 26: June 2010\n. LK Shields Solicitors Update. p.\n03. Archived from\nthe original\non 2012-06-24\n. Retrieved\n2012-04-19\n.\n↑\n\"La réutilisation des données publiquement accessibles en ligne à des fins de démarchage commercial | CNIL\"\n.\nwww.cnil.fr\n(in French)\n. Retrieved\n2020-07-05\n.\n↑\nFindDataLab.com (2020-06-09).\n\"Can You Still Perform Web Scraping With The New CNIL Guidelines?\"\n.\nMedium\n. Retrieved\n2020-07-05\n.\n↑\nNational Office for the Information Economy (February 2004).\n\"Spam Act 2003: An overview for business\"\n. Australian Communications Authority. p.\n6. Archived from\nthe original\non 2019-12-03\n. Retrieved\n2017-12-07\n.\n↑\nNational Office for the Information Economy (February 2004).\n\"Spam Act 2003: A practical guide for business\"\n(PDF)\n. Australian Communications Authority. p.\n20\n. Retrieved\n2017-12-07\n.\n↑\n\"Web Scraping for Beginners: A Guide 2024\"\n.\nProxyway\n. 2023-08-31\n. Retrieved\n2024-03-15\n.\n↑\nMayank Dhiman\nBreaking Fraud & Bot Detection Solutions\nOWASP AppSec Cali' 2018\nRetrieved February 10, 2018.\n↑\nBelanger, Ashley (28 January 2025).\n\"AI haters build tarpits to trap and trick AI scrapers that ignore robots.txt\"\n.\nArs Technica\n.\n↑\n\"JA3 - A method for profiling SSL/TLS Clients\"\n. Salesforce Engineering\n. Retrieved\n2026-01-27\n.\n↑\nErmakovich, Sergey.\n\"What Is Web Scraping?\"\n.\nHasData\n. Retrieved\n2026-01-27\n.\nRetrieved from \"\nhttps://en.wikipedia.org/w/index.php?title=Web_scraping&oldid=1391276702\n\"\nCategory\n:\nWeb scraping\nHidden categories:\nArticles with short description\nShort description is different from Wikidata\nWikipedia articles in need of updating from November 2026\nAll Wikipedia articles in need of updating\nArticles needing additional references from April 2023\nAll articles needing additional references\nArticles with multiple maintenance issues\nArticles needing cleanup from October 2025\nAll pages needing cleanup\nArticles containing how-to sections\nArticles with limited geographic scope from October 2015\nUnited States-centric\nCS1 maint: multiple names: authors list\nAll articles with unsourced statements\nArticles with unsourced statements from April 2023\nCS1 Danish-language sources (da)\nCS1 French-language sources (fr)\nSearch\nSearch\nWeb scraping\n22 languages\nAdd topic",
+    "metadata": {
+      "robots": "max-image-preview:standard",
+      "og:title": "Web scraping - Wikipedia",
+      "og:type": "website"
+    },
+    "images": [
+      {
+        "src": "https://en.wikipedia.org/static/images/icons/enwiki-25.svg",
+        "alt": ""
+      },
+      {
+        "src": "https://en.wikipedia.org/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg",
+        "alt": "Wikipedia"
+      },
+      {
+        "src": "https://en.wikipedia.org/static/images/mobile/copyright/wikipedia-tagline-en-25.svg",
+        "alt": "The Free Encyclopedia"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/Ambox_important.svg/40px-Ambox_important.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "alt": ""
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Ambox_current_red.svg/60px-Ambox_current_red.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "alt": ""
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/99/Question_book-new.svg/60px-Question_book-new.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "alt": "icon"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/Ambox_important.svg/40px-Ambox_important.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "alt": ""
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ambox_globe_content.svg/60px-Ambox_globe_content.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "alt": "Globe icon."
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Crystal_Clear_app_linneighborhood.svg/40px-Crystal_Clear_app_linneighborhood.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "alt": "icon"
+      },
+      {
+        "src": "https://en.wikipedia.org/wiki/Special:CentralAutoLogin/start?useformat=desktop&type=1x1&usesul3=1",
+        "alt": ""
+      },
+      {
+        "src": "https://en.wikipedia.org/static/images/footer/wikimedia.svg",
+        "alt": "Wikimedia Foundation"
+      },
+      {
+        "src": "https://en.wikipedia.org/w/resources/assets/mediawiki_compact.svg",
+        "alt": "Powered by MediaWiki"
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          "This article has multiple issues. Please help improve it or discuss these issues on the talk page. (Learn how and when to remove these messages) This article needs to be updated. Please help update this article to reflect recent events or newly available information. (November 2026)This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: \"Web scraping\" – news · newspapers · books · scholar · JSTOR (April 2023) (Learn how and when to remove this message) (Learn how and when to remove this message)",
+          "",
+          "This article needs to be updated. Please help update this article to reflect recent events or newly available information. (November 2026)",
+          "",
+          "This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: \"Web scraping\" – news · newspapers · books · scholar · JSTOR (April 2023) (Learn how and when to remove this message)"
+        ],
+        [
+          "",
+          "This article needs to be updated. Please help update this article to reflect recent events or newly available information. (November 2026)"
+        ],
+        [
+          "",
+          "This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: \"Web scraping\" – news · newspapers · books · scholar · JSTOR (April 2023) (Learn how and when to remove this message)"
+        ]
+      ],
+      [
+        [
+          "",
+          "This article needs to be updated. Please help update this article to reflect recent events or newly available information. (November 2026)"
+        ]
+      ],
+      [
+        [
+          "",
+          "This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: \"Web scraping\" – news · newspapers · books · scholar · JSTOR (April 2023) (Learn how and when to remove this message)"
+        ]
+      ],
+      [
+        [
+          "",
+          "This section contains instructions or advice. Wikipedia is not a guidebook; please help rewrite such content to be encyclopedic or move it to Wikiversity, Wikibooks, or Wikivoyage. (October 2025) (Learn how and when to remove this message)"
+        ]
+      ],
+      [
+        [
+          "",
+          "The examples and perspectives in this section deal primarily with the United States and do not represent a worldwide view of the subject. You may improve this section, discuss the issue on the talk page, or create a new section, as appropriate. (October 2015) (Learn how and when to remove this message)"
+        ]
+      ]
+    ],
+    "lists": [
+      [
+        "Main page",
+        "Contents",
+        "Current events",
+        "Random article",
+        "About Wikipedia",
+        "Contact us"
+      ],
+      [
+        "Help",
+        "Learn to edit",
+        "Community portal",
+        "Recent changes",
+        "Upload file",
+        "Special pages"
+      ],
+      [
+        "Donate",
+        "Create account",
+        "Log in"
+      ],
+      [
+        "Donate",
+        "Create account",
+        "Log in"
+      ],
+      [
+        "(Top)",
+        "1 History",
+        "2 Techniques Toggle Techniques subsection 2.1 Human copy-and-paste 2.2 Text pattern matching 2.3 HTTP programming 2.4 HTML parsing 2.5 DOM parsing 2.6 Vertical aggregation 2.7 Semantic annotation recognizing 2.8 Computer vision web-page analysis",
+        "3 Legal issues Toggle Legal issues subsection 3.1 United States 3.2 European Union 3.3 Australia 3.4 India",
+        "4 Methods to prevent web scraping",
+        "5 See also",
+        "6 References"
+      ],
+      [
+        "2.1 Human copy-and-paste",
+        "2.2 Text pattern matching",
+        "2.3 HTTP programming",
+        "2.4 HTML parsing",
+        "2.5 DOM parsing",
+        "2.6 Vertical aggregation",
+        "2.7 Semantic annotation recognizing",
+        "2.8 Computer vision web-page analysis"
+      ],
+      [
+        "3.1 United States",
+        "3.2 European Union",
+        "3.3 Australia",
+        "3.4 India"
+      ],
+      [
+        "العربية",
+        "الدارجة",
+        "Català",
+        "Čeština",
+        "Deutsch",
+        "Español",
+        "Euskara",
+        "فارسی",
+        "Français",
+        "Bahasa Indonesia",
+        "Íslenska",
+        "Italiano",
+        "日本語",
+        "한국어",
+        "Latviešu",
+        "Nederlands",
+        "Português",
+        "Русский",
+        "Türkçe",
+        "Українська",
+        "粵語",
+        "中文"
+      ],
+      [
+        "Article",
+        "Talk"
+      ],
+      [
+        "Read",
+        "Edit",
+        "View history",
+        "Save"
+      ],
+      [
+        "Read",
+        "Edit",
+        "View history",
+        "Save"
+      ],
+      [
+        "What links here",
+        "Related changes",
+        "Upload file",
+        "Permanent link",
+        "Page information",
+        "Cite this page",
+        "Get shortened URL",
+        "Switch to legacy parser"
+      ],
+      [
+        "Download as PDF",
+        "Printable version"
+      ],
+      [
+        "Wikimedia Commons",
+        "Wikidata item"
+      ],
+      [
+        "Blocking an IP address either manually or based on criteria such as geolocation and DNSRBL. This will also block all browsing from that address and is ineffective against distributed web crawling.[6]",
+        "Disabling any web service API that the website's system might expose.",
+        "Bots sometimes declare who they are (using user agent strings) and can be blocked on that basis using robots.txt; 'googlebot' is an example. Other bots make no distinction between themselves and a human using a browser.",
+        "Bots can be blocked by monitoring excess traffic.",
+        "Bots can sometimes be blocked with tools to verify that it is a real person accessing the site, like a CAPTCHA. Bots are sometimes coded to explicitly break specific CAPTCHA patterns or may employ third-party services that use human labor to read and respond in real-time to CAPTCHA challenges. They can be triggered because the bot is: 1) making too many requests in a short time, 2) using low-quality proxies, or 3) not covering the web scraper’s fingerprint properly.[36]",
+        "Commercial anti-bot services: Companies offer anti-bot and anti-scraping services for websites. A few web application firewalls have limited bot detection capabilities as well. However, many such solutions are not very effective.[37]",
+        "Locating bots with a honeypot or other method to identify the IP addresses of automated crawlers.",
+        "Obfuscation using CSS sprites to display such data as telephone numbers or email addresses, at the cost of accessibility to screen reader users.",
+        "Because bots rely on consistency in the front-end code of a target website, adding small variations to the HTML/CSS surrounding important data and navigation elements would require more human involvement in the initial set up of a bot and if done effectively may render the target website too difficult to scrape due to the diminished ability to automate the scraping process.",
+        "Websites can declare if crawling is allowed or not in the robots.txt file and allow partial access, limit the crawl rate, specify the optimal time to crawl and more.",
+        "Trapping bots in a tarpit, feeding them nonsensical data to poison their dataset. This method is particularly effective against bots which ignore robots.txt files.[38]",
+        "TLS Fingerprinting: Modern security systems analyze the Transport Layer Security (TLS) handshake to identify the client application. Different clients (e.g., Google Chrome vs. a Python script) send cryptographic ciphers and extensions in unique orders. This creates a unique \"fingerprint\" (such as a JA3 signature) that allows servers to detect and block automated scripts regardless of their IP address.[39][40]",
+        "Proof of work challenge like Anubis (software)."
+      ],
+      [
+        "Internet portal"
+      ],
+      [
+        "Academic journal publishing reform",
+        "Comparison of feed aggregators",
+        "Data scraping",
+        "Data wrangling",
+        "Importer",
+        "Job wrapping",
+        "Knowledge extraction",
+        "OpenSocial",
+        "Scraper site",
+        "Fake news website",
+        "Spamdexing",
+        "Domain name drop list",
+        "Text corpus",
+        "Web archiving Archive.today",
+        "Web crawler Category:Web crawlers Common Crawl Foundation",
+        "Offline reader",
+        "Link farm (blog network)",
+        "Search engine scraping"
+      ],
+      [
+        "Archive.today"
+      ],
+      [
+        "Category:Web crawlers",
+        "Common Crawl Foundation"
+      ],
+      [
+        "↑ Thapelo, Tsaone Swaabow; Namoshe, Molaletsa; Matsebe, Oduetse; Motshegwa, Tshiamo; Bopape, Mary-Jane Morongwa (2021-07-28). \"SASSCAL WebSAPI: A Web Scraping Application Programming Interface to Support Access to SASSCAL's Weather Data\". Data Science Journal. 20 24. doi:10.5334/dsj-2021-024. ISSN 1683-1470. S2CID 237719804.",
+        "↑ \"Search Engine History.com\". Search Engine History. Retrieved November 26, 2019.",
+        "↑ Miller, Joe (2013-09-04). \"Jonathon Fletcher: forgotten father of the search engine\". BBC News. Retrieved 2026-11-28.",
+        "↑ \"eBay, API's, and the Connected Web\". THE HISTORY OF THE WEB. 3 September 1995. Retrieved June 23, 2025.",
+        "↑ page, Peter Hallarchive. \"Cloudflare will now, by default, block AI bots from crawling its clients' websites\". MIT Technology Review. Archived from the original on 2025-07-01. Retrieved 2026-07-23.",
+        "1 2 \"What Is the Grass Network, and How Much Token Can You Actually Earn Sharing Bandwidth for AI?\". TerabyteTriangle. 2026-05-30. Retrieved 2026-07-23.",
+        "↑ \"LLMs and You: How AI Labs Use the Grass Network | Grass Blog\". GrassArmy. Retrieved 2026-07-23.",
+        "↑ Baier, Daniel; Decker, Reinhold; Asenova, Yana (2025-03-12). \"Collecting and Analyzing User-Generated Content for Decision Support in Marketing Management: An Overview of Methods and Use Cases\". Schmalenbach Journal of Business Research. 77: 419–455. doi:10.1007/s41471-025-00208-7.",
+        "↑ Song, Ruihua; Microsoft Research (Sep 14, 2007). \"Joint optimization of wrapper generation and template detection\" ( (PDF)). Proceedings of the 13th ACM SIGKDD international conference on Knowledge discovery and data mining. p. 894. doi:10.1145/1281192.1281287. ISBN 9781595936097. S2CID 833565. Archived from the original on October 11, 2016.",
+        "↑ Semantic annotation based web scraping",
+        "↑ Roush, Wade (2012-07-25). \"Diffbot Is Using Computer Vision to Reinvent the Semantic Web\". Xconomy. www.xconomy.com. Retrieved 2013-03-15.",
+        "↑ \"FAQ about linking – Are website terms of use binding contracts?\". www.chillingeffects.org. 2007-08-20. Archived from the original on 2002-03-08. Retrieved 2007-08-20.",
+        "↑ Kenneth, Hirschey, Jeffrey (2014-01-01). \"Symbiotic Relationships: Pragmatic Acceptance of Data Scraping\". Berkeley Technology Law Journal. 29 (4). doi:10.15779/Z38B39B. ISSN 1086-3818.{{cite journal}}: CS1 maint: multiple names: authors list (link)",
+        "↑ \"Internet Law, Ch. 06: Trespass to Chattels\". www.tomwbell.com. 2007-08-20. Retrieved 2007-08-20.",
+        "↑ \"What are the \"trespass to chattels\" claims some companies or website owners have brought?\". www.chillingeffects.org. 2007-08-20. Archived from the original on 2002-03-08. Retrieved 2007-08-20.",
+        "↑ \"Ticketmaster Corp. v. Tickets.com, Inc\". 2007-08-20. Retrieved 2007-08-20.",
+        "↑ \"American Airlines v. FareChase\" (PDF). 2007-08-20. Archived from the original (PDF) on 2011-07-23. Retrieved 2007-08-20.",
+        "↑ \"American Airlines, FareChase Settle Suit\". The Free Library. 2003-06-13. Archived from the original on 2016-03-05. Retrieved 2012-02-26.",
+        "↑ Imperva (2011). Detecting and Blocking Site Scraping Attacks. Imperva white paper.",
+        "↑ Adler, Kenneth A. (2003-07-29). \"Controversy Surrounds 'Screen Scrapers': Software Helps Users Access Web Sites But Activity by Competitors Comes Under Scrutiny\". Archived from the original on 2011-02-11. Retrieved 2010-10-27.",
+        "↑ \"CVENT, Inc. v. Eventbrite, Inc., et al\" (PDF). 2014-11-24. Archived from the original (PDF) on 2013-09-21. Retrieved 2015-11-05.",
+        "↑ \"QVC Inc. v. Resultly LLC, No. 14-06714 (E.D. Pa. filed Nov. 24, 2014)\". United States District Court for the Eastern District of Pennsylvania. Retrieved 5 November 2015.",
+        "↑ Neuburger, Jeffrey D (5 December 2014). \"QVC Sues Shopping App for Web Scraping That Allegedly Triggered Site Outage\". The National Law Review. Proskauer Rose LLP. Retrieved 5 November 2015.",
+        "↑ \"Did Iqbal/Twombly Raise the Bar for Browsewrap Claims?\" (PDF). 2010-09-17. Archived from the original (PDF) on 2011-07-23. Retrieved 2010-10-27.",
+        "↑ \"Can Scraping Non-Infringing Content Become Copyright Infringement... Because Of How Scrapers Work? | Techdirt\". Techdirt. 2009-06-10. Retrieved 2016-05-24.",
+        "↑ \"Facebook v. Power Ventures\". Electronic Frontier Foundation. July 2011. Retrieved 2016-05-24.",
+        "↑ Chung, Andrew (June 14, 2021). \"U.S. Supreme Court revives LinkedIn bid to shield personal data\". Reuters. Retrieved June 14, 2021.",
+        "↑ Whittaker, Zack (18 April 2022). \"Web scraping is legal, US appeals court reaffirms\". TechCrunch.",
+        "↑ \"UDSKRIFT AF SØ- & HANDELSRETTENS DOMBOG\" (PDF) (in Danish). bvhd.dk. 2006-02-24. Archived from the original (PDF) on 2007-10-12. Retrieved 2007-05-30.",
+        "↑ \"High Court of Ireland Decisions >> Ryanair Ltd -v- Billigfluege.de GMBH 2010 IEHC 47 (26 February 2010)\". British and Irish Legal Information Institute. 2010-02-26. Retrieved 2012-04-19.",
+        "↑ Matthews, Áine (June 2010). \"Intellectual Property: Website Terms of Use\". Issue 26: June 2010. LK Shields Solicitors Update. p. 03. Archived from the original on 2012-06-24. Retrieved 2012-04-19.",
+        "↑ \"La réutilisation des données publiquement accessibles en ligne à des fins de démarchage commercial | CNIL\". www.cnil.fr (in French). Retrieved 2020-07-05.",
+        "↑ FindDataLab.com (2020-06-09). \"Can You Still Perform Web Scraping With The New CNIL Guidelines?\". Medium. Retrieved 2020-07-05.",
+        "↑ National Office for the Information Economy (February 2004). \"Spam Act 2003: An overview for business\". Australian Communications Authority. p. 6. Archived from the original on 2019-12-03. Retrieved 2017-12-07.",
+        "↑ National Office for the Information Economy (February 2004). \"Spam Act 2003: A practical guide for business\" (PDF). Australian Communications Authority. p. 20. Retrieved 2017-12-07.",
+        "↑ \"Web Scraping for Beginners: A Guide 2024\". Proxyway. 2023-08-31. Retrieved 2024-03-15.",
+        "↑ Mayank Dhiman Breaking Fraud & Bot Detection Solutions OWASP AppSec Cali' 2018 Retrieved February 10, 2018.",
+        "↑ Belanger, Ashley (28 January 2025). \"AI haters build tarpits to trap and trick AI scrapers that ignore robots.txt\". Ars Technica.",
+        "↑ \"JA3 - A method for profiling SSL/TLS Clients\". Salesforce Engineering. Retrieved 2026-01-27.",
+        "↑ Ermakovich, Sergey. \"What Is Web Scraping?\". HasData. Retrieved 2026-01-27."
+      ],
+      [
+        "Web scraping"
+      ],
+      [
+        "Articles with short description",
+        "Short description is different from Wikidata",
+        "Wikipedia articles in need of updating from November 2026",
+        "All Wikipedia articles in need of updating",
+        "Articles needing additional references from April 2023",
+        "All articles needing additional references",
+        "Articles with multiple maintenance issues",
+        "Articles needing cleanup from October 2025",
+        "All pages needing cleanup",
+        "Articles containing how-to sections",
+        "Articles with limited geographic scope from October 2015",
+        "United States-centric",
+        "CS1 maint: multiple names: authors list",
+        "All articles with unsourced statements",
+        "Articles with unsourced statements from April 2023",
+        "CS1 Danish-language sources (da)",
+        "CS1 French-language sources (fr)"
+      ],
+      [
+        "This page was last edited on 13 December 2026, at 09:58 (UTC).",
+        "Page was rendered with Parsoid.",
+        "Text is available under the Creative Commons Attribution-ShareAlike 4.0 License; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization."
+      ],
+      [
+        "Privacy policy",
+        "About Wikipedia",
+        "Disclaimers",
+        "Contact Wikipedia",
+        "Legal & safety contacts",
+        "Code of Conduct",
+        "Developers",
+        "Statistics",
+        "Cookie statement",
+        "Mobile view"
+      ]
+    ],
+    "forms": [
+      {
+        "action": "https://en.wikipedia.org/w/index.php",
+        "method": "get",
+        "fields": [
+          {
+            "name": "search",
+            "type": "search",
+            "placeholder": "Search Wikipedia"
+          },
+          {
+            "name": "title",
+            "type": "hidden",
+            "placeholder": ""
+          }
+        ]
+      },
+      {
+        "action": "https://en.wikipedia.org/w/index.php",
+        "method": "get",
+        "fields": [
+          {
+            "name": "search",
+            "type": "search",
+            "placeholder": "Search Wikipedia"
+          },
+          {
+            "name": "title",
+            "type": "hidden",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "main_content": "Web scraping, web harvesting, or web data extraction is data scraping used for extracting data from websites.[1] Web scraping software may directly access the World Wide Web using the Hypertext Transfer Protocol (HTTP) or a web browser. While web scraping can be done manually by a software user, the term typically refers to automated processes implemented using a bot or web crawler. It is a form of copying in which specific data is gathered and copied from the web, typically into a central local database or spreadsheet, for later retrieval or analysis.\n\nScraping a web page involves fetching it and then extracting data from it. Fetching is the downloading of a page (which a browser does when a user views a page). Therefore, web crawling is a main component of web scraping, to fetch pages for later processing. Having fetched, extraction can take place. The content of a page may be parsed, searched and reformatted, and its data copied into a spreadsheet or loaded into a database. Web scrapers typically take something out of a page, to make use of it for another purpose somewhere else. An example would be finding and copying names and telephone numbers, companies and their URLs, or email addresses to a list (contact scraping). Another example is collecting competitors product prices for marketing purposes, which can involve gathering large-scale pricing datasets from e-commerce websites and analysing them using data science techniques such as trend analysis, predictive modelling, and competitive benchmarking.\n\nContact scraping is a type of web scraping that is used as a component of applications used for web indexing, web mining, and data mining, online price change monitoring and price comparison, product review scraping (to watch the competition), gathering real estate listings, weather data monitoring, website change detection, research, tracking online presence and reputation, web mashup, and web data integration.\n\nWeb pages are built using text-based markup languages (HTML and XHTML), and frequently contain a wealth of data in text form. However, most web pages are designed for human end-users and not for ease of automated use. As a result, specialized tools and software have been developed to facilitate the scraping of web pages. Web scraping applications include market research, price comparison, content monitoring and artificial intelligence. Businesses rely on web scraping services to efficiently gather and use this data.\n\nThere are methods that some websites use to prevent web scraping, such as detecting and disallowing bots from crawling (viewing) their pages. In response, web scraping systems use techniques involving DOM parsing, computer vision, and natural language processing to simulate human-like browsing to enable gathering web page content for offline parsing.\n\nAfter the birth of the World Wide Web in 1989, the first web robot,[2] World Wide Web Wanderer, was created in June 1993, which was intended only to measure the size of the web.\n\nIn December 1993, the first crawler-based web search engine, JumpStation, was launched.[3] As there were fewer websites available on the web, search engines at that time used to rely on human administrators to collect and format links. In comparison, Jump Station was the first WWW search engine to rely on a web robot.\n\nIn 2000, the first Web API and API crawler were created. In 2000, Salesforce and eBay launched their own API, with which programmers could access and download some of the data available to the public.[4] Since then, many websites offer web APIs for people to access their public database.\n\nIn the mid 2020s, the web scrapers of LLM vendors have become a major source of web traffic, using distributed web crawling to avoid detection.[5][6][7]\n\nData extraction techniques range from manual collection to sophisticated automated systems. Web scraping tools can be code-based or no-code. Commercial no-code tools use visual interfaces to configure data collection.[8] Advanced methods analyze the underlying structure of web pages to transform unstructured content into a machine-readable format. These techniques use text processing or artificial intelligence, aligning with the technical goals of the Semantic Web.\n\nThe simplest form of web scraping is manual copying and pasting of data from a web page into a text file or spreadsheet. This approach requires no technical tools and can be used when automated scraping is blocked by website restrictions or when human judgment is necessary to interpret complex content. However, manual scraping is highly inefficient for large datasets, as it is time-consuming, prone to human error, and mentally exhausting. For this reason, it is generally considered impractical compared to automated methods, except in cases where automation is not feasible.\n\nA simple approach to extract information from web pages is to use the UNIX grep command or regular expression-matching facilities of programming languages (for instance Perl or Python), in order to find text matching a specified pattern.\n\nStatic and dynamic web pages can be retrieved by posting HTTP requests to the remote web server using socket programming.\n\nMany websites have large collections of pages generated dynamically from an underlying structured source, like a database. Data of the same category are typically encoded into similar pages by a common script or template. In data mining, a program that detects such templates in a particular information source, extracts its content, and translates it into a relational form, is called a wrapper. Wrapper generation algorithms assume that input pages of a wrapper induction system conform to a common template and that they can be easily identified in terms of a URL common scheme.[9] Moreover, some semi-structured data query languages, such as XQuery and the HTQL, can be used to parse HTML pages and to retrieve and transform page content.\n\nBy using a program such as Selenium or Playwright, developers can control a web browser such as Chrome or Firefox to load, navigate, and retrieve data from websites. This method can be especially useful for scraping data from dynamic sites since a web browser will fully load each page. Once an entire page is loaded, developers can access and parse the DOM using an expression language such as XPath.\n\nThere are several companies that have developed vertical specific harvesting platforms. These platforms create and monitor a multitude of \"bots\" for specific verticals with no \"man in the loop\" (no direct human involvement), and no work related to a specific target site. The preparation involves establishing the knowledge base for the entire vertical and then the platform creates the bots automatically. The platform's robustness is measured by the quality of the information it retrieves (usually number of fields) and its scalability (how quick it can scale up to hundreds or thousands of sites). This scalability is mostly used to target the Long Tail of sites that common aggregators find complicated or too labor-intensive to harvest content from.\n\nThe pages being scraped may embrace metadata or semantic markups and annotations, which can be used to locate specific data snippets. If the annotations are embedded in the pages, as Microformat does, this technique can be viewed as a special case of DOM parsing. In another case, the annotations, organized into a semantic layer,[10] are stored and managed separately from the web pages, so the scrapers can retrieve data schema and instructions from this layer before scraping the pages.\n\nThere are efforts using machine learning and computer vision that attempt to identify and extract information from web pages by interpreting pages visually as a human being might.[11]\n\nThe legality of web scraping varies across the world. In general, web scraping may be against the terms of service of some websites, but the enforceability of these terms is unclear.[12]\n\nIn the United States, website owners can use three major legal claims to prevent undesired web scraping: (1) copyright infringement (compilation), (2) violation of the Computer Fraud and Abuse Act (\"CFAA\"), and (3) trespass to chattel.[13] However, the effectiveness of these claims relies upon meeting various criteria, and the case law is still evolving. For example, with regard to copyright, while outright duplication of original expression will in many cases be illegal, in the United States the courts ruled in Feist Publications v. Rural Telephone Service that duplication of facts is allowable.\n\nU.S. courts have acknowledged that users of \"scrapers\" or \"robots\" may be held liable for committing trespass to chattels,[14][15] which involves a computer system itself being considered personal property upon which the user of a scraper is trespassing. The best known of these cases, eBay v. Bidder's Edge, resulted in an injunction ordering Bidder's Edge to stop accessing, collecting, and indexing auctions from the eBay web site. This case involved automatic placing of bids, known as auction sniping. However, in order to succeed on a claim of trespass to chattels, the plaintiff must demonstrate that the defendant intentionally and without authorization interfered with the plaintiff's possessory interest in the computer system and that the defendant's unauthorized use caused damage to the plaintiff. Not all cases of web spidering brought before the courts have been considered trespass to chattels.[16]\n\nOne of the first major tests of screen scraping involved American Airlines (AA), and a firm called FareChase.[17] AA successfully obtained an injunction from a Texas trial court, stopping FareChase from selling software that enables users to compare online fares if the software also searches AA's website. The airline argued that FareChase's websearch software trespassed on AA's servers when it collected the publicly available data. FareChase filed an appeal in March 2003. By June, FareChase and AA agreed to settle and the appeal was dropped.[18]\n\nSouthwest Airlines has also challenged screen-scraping practices, and has involved both FareChase and another firm, Outtask, in a legal claim. Southwest Airlines charged that the screen-scraping is Illegal since it is an example of \"Computer Fraud and Abuse\" and has led to \"Damage and Loss\" and \"Unauthorized Access\" of Southwest's site. It also constitutes \"Interference with Business Relations\", \"Trespass\", and \"Harmful Access by Computer\". They also claimed that screen-scraping constitutes what is legally known as \"Misappropriation and Unjust Enrichment\", as well as being a breach of the web site's user agreement. Outtask denied all these claims, claiming that the prevailing law, in this case, should be US Copyright law and that under copyright, the pieces of information being scraped would not be subject to copyright protection. Although the cases were never resolved in the Supreme Court of the United States, FareChase was eventually shuttered by parent company Yahoo!, and Outtask was purchased by travel expense company Concur.[19] In 2012, a startup called 3Taps scraped classified housing ads from Craigslist. Craigslist sent 3Taps a cease-and-desist letter and blocked their IP addresses and later sued, in Craigslist v. 3Taps. The court held that the cease-and-desist letter and IP blocking was sufficient for Craigslist to properly claim that 3Taps had violated the Computer Fraud and Abuse Act (CFAA).\n\nAlthough these are early scraping decisions, and the theories of liability are not uniform, it is difficult to ignore a pattern emerging that the courts are prepared to protect proprietary content on commercial sites from uses which are undesirable to the owners of such sites. However, the degree of protection for such content is not settled and will depend on the type of access made by the scraper, the amount of information accessed and copied, the degree to which the access adversely affects the site owner's system and the types and manner of prohibitions on such conduct.[20]\n\nWhile the law in this area becomes more settled, entities contemplating using scraping programs to access a public web site should also consider whether such action is authorized by reviewing the terms of use and other terms or notices posted on or made available through the site. In Cvent Inc. v. Eventbrite Inc. (2010), the United States district court for the eastern district of Virginia, ruled that the terms of use should be brought to the users' attention in order for a browsewrap contract or license to be enforceable.[21] In a 2014 case, filed in the United States District Court for the Eastern District of Pennsylvania,[22] e-commerce site QVC objected to the Pinterest-like shopping aggregator Resultly's 'scraping of QVC's site for real-time pricing data. QVC alleges that Resultly \"excessively crawled\" QVC's retail site (allegedly sending 200-300 search requests to QVC's website per minute, sometimes to up to 36,000 requests per minute) which caused QVC's site to crash for two days, resulting in lost sales for QVC.[23] QVC's complaint alleges that the defendant disguised its web crawler to mask its source IP address and thus prevented QVC from quickly repairing the problem. This is a particularly interesting scraping case because QVC is seeking damages for the unavailability of their website, which QVC claims was caused by Resultly.\n\nIn the plaintiff's web site during the period of this trial, the terms of use link are displayed among all the links of the site, at the bottom of the page as most sites on the internet. This ruling contradicts the Irish ruling described below. The court also rejected the plaintiff's argument that the browse-wrap restrictions were enforceable in view of Virginia's adoption of the Uniform Computer Information Transactions Act (UCITA)—a uniform law that many believed was in favor on common browse-wrap contracting practices.[24]\n\nIn Facebook, Inc. v. Power Ventures, Inc., a district court ruled in 2012 that Power Ventures could not scrape Facebook pages on behalf of a Facebook user. The case is on appeal, and the Electronic Frontier Foundation filed a brief in 2015 asking that it be overturned.[25][26] In Associated Press v. Meltwater U.S. Holdings, Inc., a court in the US held Meltwater liable for scraping and republishing news information from the Associated Press, but a court in the United Kingdom held in favor of Meltwater.\n\nThe Ninth Circuit ruled in 2019 that web scraping did not violate the CFAA in hiQ Labs v. LinkedIn. The case was appealed to the United States Supreme Court, which returned the case to the Ninth Circuit to reconsider the case in light of the 2021 Supreme Court decision in Van Buren v. United States which narrowed the applicability of the CFAA.[27] On this review, the Ninth Circuit upheld their prior decision.[28]\n\nInternet Archive collects and distributes a significant number of publicly available web pages without being considered to be in violation of copyright laws.[citation needed ]\n\nIn February 2006, the Danish Maritime and Commercial Court (Copenhagen) ruled that systematic crawling, indexing, and deep linking by portal site ofir.dk of real estate site Home.dk does not conflict with Danish law or the database directive of the European Union.[29]\n\nIn a February 2010 case complicated by matters of jurisdiction, Ireland's High Court delivered a verdict that illustrates the inchoate state of developing case law. In the case of Ryanair Ltd v Billigfluege.de GmbH, Ireland's High Court ruled Ryanair's \"click-wrap\" agreement to be legally binding. In contrast to the findings of the United States District Court Eastern District of Virginia and those of the Danish Maritime and Commercial Court, Justice Michael Hanna ruled that the hyperlink to Ryanair's terms and conditions was plainly visible, and that placing the onus on the user to agree to terms and conditions in order to gain access to online services is sufficient to comprise a contractual relationship.[30] The decision is under appeal in Ireland's Supreme Court.[31]\n\nOn April 30, 2020, the French Data Protection Authority (CNIL) released new guidelines on web scraping.[32] The CNIL guidelines made it clear that publicly available data is still personal data and cannot be repurposed without the knowledge of the person to whom that data belongs.[33]\n\nIn Australia, the Spam Act 2003 outlaws some forms of web harvesting, although this only applies to email addresses.[34][35]\n\nBesides a few cases dealing with IPR infringement, Indian courts have not expressly ruled on the legality of web scraping. However, since all common forms of electronic contracts are enforceable in India, violating the terms of use prohibiting data scraping will be a violation of the contract law. It will also violate the Information Technology Act, 2000, which penalizes unauthorized access to a computer resource or extracting data from a computer resource.\n\nThe administrator of a website can use various measures to stop or slow a bot. Some techniques include:",
+    "structured_data": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "Web scraping",
+        "url": "https://en.wikipedia.org/wiki/Web_scraping",
+        "sameAs": "http://www.wikidata.org/entity/Q665452",
+        "mainEntity": "http://www.wikidata.org/entity/Q665452",
+        "author": {
+          "@type": "Organization",
+          "name": "Contributors to Wikimedia projects"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Wikimedia Foundation, Inc.",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.wikimedia.org/static/images/wmf-hor-googpub.png"
+          }
+        },
+        "datePublished": "2005-09-17T18:57:30Z",
+        "dateModified": "2026-12-13T09:58:49Z",
+        "headline": "data scraping used for extracting data from websites"
+      }
+    ],
+    "word_count": 2678,
+    "reading_time_minutes": 13.4,
+    "language": "en"
+  }
+]

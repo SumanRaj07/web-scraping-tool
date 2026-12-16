@@ -1,0 +1,4 @@
+url,final_url,status_code,title,headings,links,images,tables,word_count,error
+https://example.com,https://example.com/,200,Example Domain,0,0,0,0,,
+https://www.wikipedia.org,https://www.wikipedia.org/,200,Wikipedia,7,370,7,0,,
+https://this-domain-does-not-exist-12345.example,,,,0,0,0,0,,Could not connect to https://this-domain-does-not-exist-12345.example (DNS or network problem)
